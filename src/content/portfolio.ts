@@ -162,6 +162,16 @@ export const projects: Project[] = [
     stack: ["Fiori", "ABAP", "RAP", "CDS Views"],
   },
   {
+    id: "imcopa-cte-frete",
+    category: "sap",
+    stack: ["ABAP", "SAP GRC", "CT-e", "ICMS"],
+  },
+  {
+    id: "ssa-sustentacao-multimodulo",
+    category: "sap",
+    stack: ["ABAP OO", "SAP EWM", "CO-PA", "SAP Asset Manager"],
+  },
+  {
     id: "leiloes-agrobold",
     category: "web",
     stack: ["Vue.js", "PHP", "WebSocket"],

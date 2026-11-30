@@ -143,21 +143,42 @@
         "start": "May 2022",
         "end": "May 2024",
         "highlights": [
-          "Development and support of custom and standard SAP solutions in ECC and S/4HANA landscapes, using SAP Fiori UI5 Freestyle, JavaScript, SAP BTP, Azure DevOps, Web IDE, SAP Business Application Studio and SAP Mobile Hybrid.",
-          "Development and maintenance of SAP Fiori UI5 Freestyle applications, ensuring adherence to SAP Fiori Design Guidelines (SAP BAS, VS Code and Web IDE).",
-          "Modeled CDS Views and RAP services consumed by Fiori Elements applications running in production at SIPAL, BRF and São Salvador Alimentos.",
-          "AMS support: diagnosed incidents across CDS Views, OData services and ABAP logic, delivering fixes through controlled transports to production.",
-          "Focal Freestyle front-end developer on the SAP implementation project under SAP Activate methodology.",
-          "Hybrid Fiori Elements + Freestyle applications: standard templates for list screens, custom code only on exception flows.",
-          "Managed the development lifecycle in Azure DevOps, from backlog to transport."
+          "Worked as a SAP Full Stack consultant at a multi-client consultancy (agribusiness, food and logistics), alternating between implementation, enhancements and AMS support on ECC and S/4HANA landscapes.",
+          "Built and maintained SAP Fiori UI5 Freestyle and Fiori Elements applications aligned with the Fiori Design Guidelines (SAP BAS, VS Code and Web IDE), published to the SAP Fiori Launchpad.",
+          "Modeled CDS Views and RAP and SEGW services (OData V2 and V4) consumed by production applications at SIPAL, BRF and SSA.",
+          "Ran AMS support end to end: diagnosed incidents across CDS, OData and ABAP, applied SAP Notes, fixed and moved changes through controlled DEV, QAS and PRD transports.",
+          "Served as focal Freestyle front-end developer on an implementation project under SAP Activate, with hybrid Fiori Elements and Freestyle extensions (standard templates on list screens, custom code only on exceptions).",
+          "Delivered SAP Mobile Hybrid solutions (HAT and Asset Manager) with offline field operation.",
+          "Managed the development lifecycle in Azure DevOps, from backlog to transport, with no modification to standard, following Clean Core guidelines."
         ],
         "subtopics": [
           {
-            "title": "Client/Allocation: SIPAL, Agricultural Optimization",
+            "title": "Client/Allocation: SSA (São Salvador Alimentos), Multi-module Technical Support",
+            "items": [
+              "ECC and S/4HANA support in object-oriented and procedural ABAP: fixes in BAdIs, User Exits and Enhancement Points on standard modules, without breaking upgradeability.",
+              "SAP EWM: root-cause analysis of box scanning outside the intermediate position (parameter mismatch between QAS and PRD) and a fix separating scanning logic from balance checks.",
+              "CO-PA and MM: applied SAP Notes in DEV and QAS and handled contract and allocation tasks, with evidence and time tracking.",
+              "SAP to external system interfaces via BAPI, RFC, IDoc and Web Services, with error handling and traceable reprocessing.",
+              "ALV reports, Module Pool, SmartForms/Adobe Forms and BDC loads, plus fixes in CDS Views, OData services and ABAP logic.",
+              "Development in Eclipse ADT with TASK/TR transports and impact control across DEV, QAS and PRD.",
+              "SAP Asset Manager: technical configuration and extensions aligned to maintenance and asset management flows."
+            ]
+          },
+          {
+            "title": "Client/Allocation: SIPAL, Agricultural Optimization and Export Control",
             "items": [
               "SAPUI5/Fiori apps for agricultural management, exposing data through CDS Views, RAP and SAP Gateway (SEGW).",
               "OData V2 and V4 services with standard service extensions, reducing coupling and rework across layers.",
+              "Support for the Export Control app: debug-based diagnosis of a document-linking block caused by an operation filter, with a process fix.",
               "UX and performance tuning for fast execution by field and back-office teams."
+            ]
+          },
+          {
+            "title": "Client/Allocation: IMCOPA, CT-e Receipt and Freight (GRC/Inbound)",
+            "items": [
+              "Delivered the evolution of automatic freight registration from CT-e in the inbound flow (GRC), including CT-e with tolls charged outside the document.",
+              "Reviewed the freight ICMS tax base rule after the fiscal change on tolls, aligned with the functional team.",
+              "QAS homologation with test CT-e and follow-up through functional validation and release to production."
             ]
           },
           {
@@ -169,19 +190,17 @@
             ]
           },
           {
-            "title": "São Salvador Alimentos (SSA): SAP Technical Support (ABAP, Fiori and Asset Manager)",
-            "items": [
-              "ECC and S/4HANA support in object-oriented and procedural ABAP: fixes in BAdIs, User Exits and Enhancement Points on standard modules, without breaking upgradeability.",
-              "SAP ↔ external system interfaces via BAPI, RFC, IDoc and Web Services, with error handling and traceable reprocessing.",
-              "ALV reports, Module Pool, SmartForms/Adobe Forms and BDC data loads, plus fixes in CDS Views, OData services and ABAP logic.",
-              "Development in Eclipse ADT with transports via TASK/TR and impact control across DEV, QAS and PRD.",
-              "SAP Asset Manager: configuration and technical extensions aligned to maintenance and asset management flows."
-            ]
-          },
-          {
             "title": "Client/Allocation: LIGGA",
             "items": [
               "Support and evolution of SAP solutions, focusing on technical fixes, stability, and continuous improvement in production."
+            ]
+          },
+          {
+            "title": "Multi-client AMS portfolio: Fazendão, Nova Agri, Multilog, FGM, BRFértil, mBRF and C.VALE",
+            "items": [
+              "Handled incidents and enhancement requests in ABAP, Fiori and OData, prioritized by criticality.",
+              "Handled jobs and processing queues, variable parameters (STVARV) and transit invoice PDF generation.",
+              "Recorded evidence, questions and hours per ticket, with controlled transport to production."
             ]
           }
         ]
@@ -303,6 +322,34 @@
         "businessImpact": [
           "Standardized field processes across teams, reducing execution variance per user.",
           "End-to-end traceability of agricultural operations, from entry to lookup."
+        ]
+      },
+      "imcopa-cte-frete": {
+        "title": "CT-e Receipt and Freight ICMS (IMCOPA)",
+        "summary": "Delivery of automatic freight registration from CT-e in the inbound flow (GRC), including CT-e with tolls charged outside and a review of the ICMS tax base.",
+        "technicalDeepDive": [
+          "Inbound CT-e flow via GRC with automatic freight registration",
+          "Handling CT-e with tolls charged outside the document",
+          "Freight ICMS tax base rule reviewed after the fiscal change",
+          "QAS homologation with test CT-e, together with the functional team"
+        ],
+        "businessImpact": [
+          "CT-e with tolls covered by automatic freight registration",
+          "ICMS tax base aligned with the current fiscal rule"
+        ]
+      },
+      "ssa-sustentacao-multimodulo": {
+        "title": "Multi-module SAP Support (SSA)",
+        "summary": "Technical support for ECC and S/4HANA across EWM, CO-PA, MM and Asset Manager, with root-cause analysis, SAP Notes and controlled transports.",
+        "technicalDeepDive": [
+          "EWM scanning root cause: parameter mismatch between QAS and PRD",
+          "SAP Notes applied in DEV and QAS (CO-PA) with evidence per ticket",
+          "BAdIs, User Exits and Enhancement Points without breaking upgradeability",
+          "Interfaces via BAPI, RFC, IDoc and Web Services with traceable reprocessing"
+        ],
+        "businessImpact": [
+          "Traceable fixes from incident to production transport",
+          "Scanning separated from balance checks, reducing regressions in the process"
         ]
       },
       "appgraos-brf": {

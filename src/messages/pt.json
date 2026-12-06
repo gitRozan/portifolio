@@ -96,16 +96,18 @@
         "end": "Presente",
         "highlights": [
           "Adequo o código customizado do ECC ao S/4HANA na conversão brownfield, remediando objetos Z apontados pelo ATC e ajustando às simplificações do modelo de dados.",
-          "Troco transações antigas por apps Fiori e serviços OData (SEGW e RAP), como o app de Lucro Não Realizado, e participo da especificação propondo melhorias de fluxo.",
-          "Reescrevo relatórios críticos com CDS Views e Open SQL depois de medir o gargalo no ST05 e no SAT."
+          "Desenvolvo as soluções de resíduos e MIDs do novo S/4HANA: relatório de MIDs, cargas em massa por planilha (ativo, MRO e inservíveis) e confirmação em massa de MTR.",
+          "Troco transações antigas por apps Fiori e serviços OData (SEGW e RAP), como o app de Lucro Não Realizado, e participo da especificação propondo melhorias de fluxo."
         ],
         "subtopics": [
           {
-            "title": "Logística, manutenção e modificações na conversão",
+            "title": "Ambiental (EHS), logística e modificações na conversão",
             "items": [
-              "Adapto desenvolvimentos de SAP EWM e SAP Event Management ao S/4HANA, mantendo as integrações logísticas funcionando depois da conversão.",
-              "Ajusto os desenvolvimentos de manutenção (MRO) às mudanças do S/4HANA, preservando as regras de negócio que vinham do ECC.",
-              "Trato modificações e enhancements no upgrade (SPAU/SPDD), devolvendo ao standard o que for possível e levando o restante para BAdIs."
+              "No SAP EHS Environment Management, desenvolvi o programa de atualização do status de homologação e o relatório de logs por funcionalidade do app My Permits.",
+              "Proponho os perfis de acesso dos apps customizados de TM e Waste.",
+              "Adapto desenvolvimentos de SAP EWM ao S/4HANA, mantendo as integrações logísticas funcionando depois da conversão.",
+              "Ajusto os desenvolvimentos de manutenção (MRO) e trato modificações no upgrade (SPAU/SPDD), devolvendo ao standard o que for possível e levando o restante para BAdIs.",
+              "Reescrevo relatórios críticos com CDS Views e Open SQL depois de medir o gargalo no ST05 e no SAT."
             ]
           }
         ]
@@ -135,7 +137,7 @@
         "end": "Mar 2026",
         "highlights": [
           "Entreguei GAPs de um projeto greenfield S/4HANA na indústria farmacêutica, da Especificação Técnica ao go-live, com RAP, CDS Views e Fiori.",
-          "No SAP BTP, construí a gestão de amostras de substâncias controladas, com conversão de unidades por densidade, livro de controle e rastreio por nota fiscal.",
+          "No SAP BTP, construí o Cockpit de Materiais Controlados: cadastro do responsável técnico (CRF/CRQ), parceiro regulatório e livro de movimentações com conversão por densidade, para as obrigações junto à Polícia Federal e à Polícia Civil.",
           "Desenvolvi apps Fiori de indicadores de manutenção e um app mobile de ordens, além de ET, TUT, remediação de ATC e testes SIT."
         ],
         "subtopics": [

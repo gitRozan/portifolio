@@ -96,16 +96,18 @@
         "end": "Present",
         "highlights": [
           "Adapt ECC custom code to S/4HANA in the brownfield conversion, remediating Z objects flagged by ATC and adjusting to data model simplifications.",
-          "Replace old transactions with Fiori apps and OData services (SEGW and RAP), such as the Unrealized Profit app, and take part in specification by proposing flow improvements.",
-          "Rewrite critical reports with CDS Views and Open SQL after measuring the bottleneck in ST05 and SAT."
+          "Build the waste and MID solutions of the new S/4HANA: MID report, spreadsheet mass uploads (asset, MRO and scrap) and mass confirmation of MTR waste manifests.",
+          "Replace old transactions with Fiori apps and OData services (SEGW and RAP), such as the Unrealized Profit app, and take part in specification by proposing flow improvements."
         ],
         "subtopics": [
           {
-            "title": "Logistics, maintenance and modifications in the conversion",
+            "title": "Environmental (EHS), logistics and modifications in the conversion",
             "items": [
-              "Adapt SAP EWM and SAP Event Management developments to S/4HANA, keeping logistics integrations running after the conversion.",
-              "Adjust maintenance (MRO) developments to S/4HANA changes, preserving the business rules carried over from ECC.",
-              "Handle modifications and enhancements during the upgrade (SPAU/SPDD), returning to standard where possible and moving the rest to BAdIs."
+              "In SAP EHS Environment Management, built the homologation status update program and the per-feature log report of the My Permits app.",
+              "Propose access profiles for the custom TM and Waste apps.",
+              "Adapt SAP EWM developments to S/4HANA, keeping logistics integrations running after the conversion.",
+              "Adjust maintenance (MRO) developments and handle modifications during the upgrade (SPAU/SPDD), returning to standard where possible and moving the rest to BAdIs.",
+              "Rewrite critical reports with CDS Views and Open SQL after measuring the bottleneck in ST05 and SAT."
             ]
           }
         ]
@@ -135,7 +137,7 @@
         "end": "Mar 2026",
         "highlights": [
           "Delivered GAPs on a greenfield S/4HANA project in the pharmaceutical industry, from Technical Specification to go-live, with RAP, CDS Views and Fiori.",
-          "On SAP BTP, built controlled-substance sample management, with density-based unit conversion, a control ledger and traceability by invoice.",
+          "On SAP BTP, built the Controlled Materials Cockpit: technical lead registration (CRF/CRQ), regulatory business partner and a movement ledger with density-based conversion, for Federal and Civil Police reporting.",
           "Built maintenance KPI Fiori apps and a mobile maintenance order app, plus technical specs, technical unit tests, ATC remediation and SIT testing."
         ],
         "subtopics": [

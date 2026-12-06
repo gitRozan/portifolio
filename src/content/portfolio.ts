@@ -232,7 +232,7 @@ export const skillGroups: SkillGroup[] = [
   },
   {
     id: "platforms",
-    items: ["SAP S/4HANA", "SAP ECC", "SAP BTP", "SAP HANA Cloud", "SAP HANA Native (Calculation Views, Table Functions)", "Cloud Foundry", "SAP Cloud Platform (Neo)", "SAP EWM", "SAP Event Management", "SAP Fiori Launchpad", "SAP Build Work Zone"],
+    items: ["SAP S/4HANA", "SAP ECC", "SAP BTP", "SAP HANA Cloud", "SAP HANA Native (Calculation Views, Table Functions)", "Cloud Foundry", "SAP Cloud Platform (Neo)", "SAP EWM", "SAP EHS Environment Management", "SAP Fiori Launchpad", "SAP Build Work Zone"],
   },
   {
     id: "abapClassic",

@@ -75,8 +75,8 @@ export function buildReferenceGroupsForCV(
 
 export const experiences: Experience[] = [
   {
-    id: "braskem",
-    company: "Braskem",
+    id: "vale",
+    company: "Vale",
     startYM: "2026-05",
   },
   {
@@ -91,8 +91,8 @@ export const experiences: Experience[] = [
     startYM: "2024-11",
   },
   {
-    id: "vale",
-    company: "Vale",
+    id: "braskem",
+    company: "Braskem",
     startYM: "2024-05",
   },
   {

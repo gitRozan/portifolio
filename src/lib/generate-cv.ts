@@ -289,6 +289,8 @@ export function generateCVHTML(data: CVData): string {
 
     .summary { font-size: 12px; color: var(--text); white-space: pre-line; line-height: 1.5; }
 
+    .skill-lines { display: grid; gap: 5px; font-size: 11px; line-height: 1.45; color: var(--text); }
+    .skill-line-label { font-weight: 700; color: var(--ink); }
     .skills-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 20px; }
     .skill-group { min-width: 0; }
     .skill-group .meta-label { margin-bottom: 5px; }
@@ -466,29 +468,11 @@ export function generateCVHTML(data: CVData): string {
           <div class="summary">${data.about}</div>
         </section>
 
-        ${data.highlights && data.highlights.length > 0 ? `
-        <section class="content-section">
-          <h2 class="section-title">${data.highlightsTitle ?? strings.highlights}</h2>
-          ${data.highlights.slice(0, 4).map((x) => `
-          <div class="meta-item" style="margin-top:8px">
-            <div class="meta-label">${x.label}</div>
-            <div class="meta-value">${x.value}</div>
-          </div>
-          `).join("")}
-        </section>
-        ` : ""}
-
         <section class="content-section">
           <h2 class="section-title">${data.skillsTitle}</h2>
-          <div class="skills-grid">
+          <div class="skill-lines">
             ${data.skillGroups
-              .map(
-                (g) => `
-            <div class="skill-group">
-              <div class="meta-label">${g.label}</div>
-              <div class="tag-list">${g.items.map((s) => `<span class="tag">${s}</span>`).join("")}</div>
-            </div>`
-              )
+              .map((g) => `<div class="skill-line"><span class="skill-line-label">${g.label}:</span> ${g.items.join(", ")}</div>`)
               .join("")}
           </div>
         </section>
@@ -509,27 +493,6 @@ export function generateCVHTML(data: CVData): string {
               <ul class="bullets">
                 ${exp.highlights.map((h) => `<li>${h}</li>`).join("")}
               </ul>
-              ${exp.subtopics ? exp.subtopics.map((sub) => `
-                <div class="subtopic">
-                  <div class="subtopic-title">${sub.title}</div>
-                  <ul class="bullets">
-                    ${sub.items.map((item) => `<li>${item}</li>`).join("")}
-                  </ul>
-                </div>
-              `).join("") : ""}
-            </div>
-          `).join("")}
-        </section>
-
-        <section class="content-section">
-          <h2 class="section-title">${data.projectsTitle}</h2>
-          ${data.projectsSections.map((proj) => `
-            <div class="item">
-              <div class="project-title">${proj.title}</div>
-              <div class="project-summary">${proj.summary}</div>
-              <div class="stack">
-                ${proj.stack.map((tech) => `<span class="stack-tag">${tech}</span>`).join("")}
-              </div>
             </div>
           `).join("")}
         </section>
@@ -918,20 +881,7 @@ export async function generateCVDocx(data: CVData): Promise<Blob> {
     if (meta) children.push(docxP(meta));
   };
 
-  // Em SAP a certificacao e' criterio de triagem, nao rodape: vai logo apos o resumo.
-  if (otherCredentials.length) {
-    children.push(docxP(strings.certifications, HeadingLevel.HEADING_1));
-    otherCredentials.forEach(renderCredential);
-    children.push(new Paragraph({ text: "" }));
-  }
-
-  children.push(docxP(strings.skills, HeadingLevel.HEADING_1));
-  for (const group of data.skillGroups) {
-    children.push(docxP(`${group.label}: ${group.items.join(", ")}`));
-  }
-  children.push(docxP(`${strings.languages}: ${data.languages.join(", ")}`));
-  children.push(new Paragraph({ text: "" }));
-
+  // Recrutador e ATS procuram a experiencia logo apos o resumo; certificacoes e competencias vem em seguida.
   children.push(docxP(strings.experience, HeadingLevel.HEADING_1));
 
   for (const exp of data.experienceSections) {
@@ -951,19 +901,25 @@ export async function generateCVDocx(data: CVData): Promise<Blob> {
     children.push(new Paragraph({ text: "" }));
   }
 
+  // Em SAP a certificacao e' criterio de triagem: logo depois da experiencia.
+  if (otherCredentials.length) {
+    children.push(docxP(strings.certifications, HeadingLevel.HEADING_1));
+    otherCredentials.forEach(renderCredential);
+    children.push(new Paragraph({ text: "" }));
+  }
+
+  children.push(docxP(strings.skills, HeadingLevel.HEADING_1));
+  for (const group of data.skillGroups) {
+    children.push(docxP(`${group.label}: ${group.items.join(", ")}`));
+  }
+  children.push(docxP(`${strings.languages}: ${data.languages.join(", ")}`));
+  children.push(new Paragraph({ text: "" }));
+
   if (educationItems.length) {
     children.push(docxP(strings.education, HeadingLevel.HEADING_1));
     educationItems.forEach(renderCredential);
     children.push(new Paragraph({ text: "" }));
   }
-
-  children.push(docxP(strings.projects, HeadingLevel.HEADING_1));
-  for (const proj of data.projectsSections) {
-    children.push(docxP(proj.title, HeadingLevel.HEADING_2));
-    children.push(docxP(proj.summary));
-    children.push(docxP(`${strings.stack}: ${proj.stack.join(", ")}`));
-  }
-  children.push(new Paragraph({ text: "" }));
 
   if (data.recommendationGroups?.length) {
     children.push(docxP(strings.references, HeadingLevel.HEADING_1));

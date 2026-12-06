@@ -252,11 +252,15 @@ export function generateCVHTML(data: CVData): string {
       font-weight: 600;
     }
     .top-skills { margin-top: 10px; display: flex; flex-wrap: wrap; gap: 5px; max-width: 100%; overflow: hidden; }
+    /* html2canvas desenha o texto alguns px abaixo do navegador; o padding-bottom compensa no PDF. */
     .chip {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      padding: 4px 10px;
+      display: inline-block;
+      box-sizing: border-box;
+      height: 22px;
+      line-height: 14px;
+      padding: 0 10px 6px;
+      text-align: center;
+      vertical-align: middle;
       border-radius: 999px;
       border: 1px solid rgba(37, 99, 235, 0.22);
       background: rgba(37, 99, 235, 0.06);
@@ -264,7 +268,6 @@ export function generateCVHTML(data: CVData): string {
       font-size: 10.5px;
       font-weight: 600;
       white-space: nowrap;
-      line-height: 1.2;
     }
 
     .block + .block { margin-top: 16px; }
@@ -292,18 +295,20 @@ export function generateCVHTML(data: CVData): string {
 
     .tag-list { display: flex; flex-wrap: wrap; gap: 5px; max-width: 100%; overflow: hidden; }
     .tag {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
+      display: inline-block;
+      box-sizing: border-box;
+      height: 22px;
+      line-height: 14px;
+      padding: 0 8px 6px;
+      text-align: center;
+      vertical-align: middle;
       font-size: 10.5px;
       font-weight: 600;
       color: var(--text);
       background: rgba(15, 23, 42, 0.04);
       border: 1px solid rgba(15, 23, 42, 0.08);
-      padding: 4px 8px;
       border-radius: 999px;
       white-space: nowrap;
-      line-height: 1.2;
     }
 
     .edu-list { display: grid; gap: 8px; }
@@ -360,10 +365,11 @@ export function generateCVHTML(data: CVData): string {
     .project-summary { font-size: 11.5px; color: var(--text); margin-top: 3px; }
     .stack { margin-top: 6px; display: flex; flex-wrap: wrap; gap: 5px; max-width: 100%; overflow: hidden; }
     .stack-tag {
-      display: inline-flex; align-items: center; justify-content: center;
+      display: inline-block; box-sizing: border-box; height: 20px; line-height: 13px;
+      padding: 0 8px 5px; text-align: center; vertical-align: middle;
       font-size: 10px; font-weight: 600; color: var(--brand-ink);
       background: rgba(37, 99, 235, 0.06); border: 1px solid rgba(37, 99, 235, 0.16);
-      padding: 3px 8px; border-radius: 999px; white-space: nowrap; line-height: 1.2;
+      border-radius: 999px; white-space: nowrap;
     }
 
     @media print {

@@ -142,9 +142,34 @@ export const experiences: Experience[] = [
 // de negocio explicito; Cockpit e SIPAL sao mais descritivos.
 export const projects: Project[] = [
   {
+    id: "substancias-controladas",
+    category: "sap",
+    stack: ["RAP", "CDS Views", "SAP Fiori", "SAP BTP", "SAP QM"],
+  },
+  {
+    id: "residuos-mid-vale",
+    category: "sap",
+    stack: ["ABAP", "ALV", "SAP EHS", "Excel Upload", "SAP Fiori"],
+  },
+  {
+    id: "vendavo-braskem",
+    category: "sap",
+    stack: ["SAPUI5 Freestyle", "SAP BTP", "Integration Suite", "SAP Build Work Zone"],
+  },
+  {
+    id: "icms-fecp-thomson",
+    category: "sap",
+    stack: ["SAP HANA", "SAPUI5", "JavaScript", "SAP Neo"],
+  },
+  {
     id: "appgraos-brf",
     category: "sap",
     stack: ["Hybrid App (HAT)", "SAPUI5", "Offline"],
+  },
+  {
+    id: "manutencao-kpi-mobile",
+    category: "sap",
+    stack: ["SAPUI5", "CDS Views", "OData", "SAP PM"],
   },
   {
     id: "integracao-ecommerce-domvs",
@@ -180,7 +205,7 @@ export const projects: Project[] = [
     id: "leilao-cotas",
     category: "web",
     stack: ["React Native", "AWS Serverless"],
-  }
+  },
 ];
 
 export type SkillGroup = {

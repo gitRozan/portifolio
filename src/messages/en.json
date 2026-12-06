@@ -287,17 +287,86 @@
       }
     },
     "projects": {
-      "cockpit-veiculos": {
-        "title": "Vehicle Management Cockpit (ACCÇÃO)",
-        "summary": "SAPUI5 cockpit with near real-time fleet status, validating vehicles directly with Detran.",
+      "substancias-controladas": {
+        "title": "Controlled Substance Management (Pharmaceutical Industry)",
+        "summary": "Fiori cockpit to control substances regulated by the Federal and Civil Police, from technical lead registration to the movement ledger.",
         "technicalDeepDive": [
-          "SAPUI5 Freestyle consuming OData from SAP ECC and S/4HANA for fleet, drivers and vehicles",
-          "Data on SAP HANA Cloud via SAP BTP, orchestrating the Fiori front end and SAP back end",
-          "Detran lookups to validate vehicle status, with per-call error handling"
+          "Controlled Materials Cockpit with technical lead registration (CRF/CRQ) stored on the plant master",
+          "CDS Views and RAP for movements, control matrix and regulatory business partner (BP)",
+          "Movement report with density-based unit conversion (KG and L) linked to the invoice",
+          "Control ledger and a job that processes the movements"
         ],
         "businessImpact": [
-          "Fleet status in one place, without checking spreadsheet by spreadsheet",
-          "Less rework reconciling operational data with official Detran status"
+          "Every controlled substance movement traced to the tax document",
+          "Data ready for Federal and Civil Police reporting"
+        ]
+      },
+      "residuos-mid-vale": {
+        "title": "Waste and MID Management in the S/4HANA Conversion (Vale)",
+        "summary": "Reports, mass uploads and confirmations to control MIDs and waste in the new S/4HANA.",
+        "technicalDeepDive": [
+          "MID report (ZWAREH004) with filters and per-scenario tests",
+          "Spreadsheet mass upload of asset, MRO and other scrap MIDs, with mass completion and cancellation",
+          "Mass confirmation of MTR (waste transport manifests)",
+          "EHS homologation status update and per-feature log report"
+        ],
+        "businessImpact": [
+          "Operations done item by item now run in bulk from a spreadsheet",
+          "History of every feature available for audit"
+        ]
+      },
+      "vendavo-braskem": {
+        "title": "SAP ↔ Vendavo Integration (Braskem)",
+        "summary": "SAPUI5 Freestyle apps on SAP BTP for the greenfield Vendavo pricing project, matching the Figma prototype.",
+        "technicalDeepDive": [
+          "SAPUI5 Freestyle built pixel by pixel from Figma",
+          "SAP Integration Suite (iFlows) and ECC consumed through Destinations and Cloud Connector",
+          "Build and deploy to Cloud Foundry through SAP Business Application Studio",
+          "Apps published on SAP Build Work Zone"
+        ],
+        "businessImpact": [
+          "Interface identical to the business-approved prototype",
+          "Side-by-side extension with no changes to ECC standard"
+        ]
+      },
+      "icms-fecp-thomson": {
+        "title": "ICMS and FECP Tax Assessment (Thomson Reuters)",
+        "summary": "Fixes and improvements to ICMS and FECP assessment in Tax One for SAP, for telecom clients such as Vivo.",
+        "technicalDeepDive": [
+          "Calculation views and table functions in SAP HANA for invoice drill-down",
+          "Automatic FECP adjustments checked against the assessment summary",
+          "SAPUI5 JavaScript apps on SAP Cloud Platform (Neo)"
+        ],
+        "businessImpact": [
+          "Selected invoices matching the assessment adjustment amount",
+          "Tax compliance across high document volumes"
+        ]
+      },
+      "appgraos-brf": {
+        "title": "AppGrãos (BRF)",
+        "summary": "SAPUI5 app to buy commodities on the web, on mobile and offline in the field, on top of an SAP database with millions of records.",
+        "technicalDeepDive": [
+          "SAPUI5 on HAT with offline store and sync on reconnect",
+          "OData over an SAP database with millions of records and transactional validation",
+          "Freight calculation and contract validation working offline"
+        ],
+        "businessImpact": [
+          "One app for web, mobile and fields with no signal",
+          "Purchases closed in the field, without returning to the office"
+        ]
+      },
+      "manutencao-kpi-mobile": {
+        "title": "Maintenance KPIs and Mobile App (Pharmaceutical Industry)",
+        "summary": "Fiori maintenance KPI apps and a mobile order app, with filters by plant, area, location and equipment.",
+        "technicalDeepDive": [
+          "Apps for available times, indicators, metrics and weight, with cause calculation",
+          "Mobile order app with confirmations, results catalog and deviation cause",
+          "CDS Views and OData over maintenance orders and notifications (PM)",
+          "Filter and text adjustments from integration testing (SIT)"
+        ],
+        "businessImpact": [
+          "Maintenance indicators checked directly in Fiori",
+          "Order confirmations from a phone, right at the equipment"
         ]
       },
       "integracao-ecommerce-domvs": {
@@ -312,6 +381,19 @@
         "businessImpact": [
           "Automated financial reconciliation between SAP and e-commerce",
           "Duplicate sales stopped before reaching finance"
+        ]
+      },
+      "cockpit-veiculos": {
+        "title": "Vehicle Management Cockpit (ACCÇÃO)",
+        "summary": "SAPUI5 cockpit with near real-time fleet status, validating vehicles directly with Detran.",
+        "technicalDeepDive": [
+          "SAPUI5 Freestyle consuming OData from SAP ECC and S/4HANA for fleet, drivers and vehicles",
+          "Data on SAP HANA Cloud via SAP BTP, orchestrating the Fiori front end and SAP back end",
+          "Detran lookups to validate vehicle status, with per-call error handling"
+        ],
+        "businessImpact": [
+          "Fleet status in one place, without checking spreadsheet by spreadsheet",
+          "Less rework reconciling operational data with official Detran status"
         ]
       },
       "sipal-otimizacao-agricola": {
@@ -353,19 +435,6 @@
         "businessImpact": [
           "Every fix traced from incident to production transport",
           "Scanning separated from balance checks, with fewer regressions in the process"
-        ]
-      },
-      "appgraos-brf": {
-        "title": "AppGrãos (BRF)",
-        "summary": "SAPUI5 app to buy commodities on the web, on mobile and offline in the field, on top of an SAP database with millions of records.",
-        "technicalDeepDive": [
-          "SAPUI5 on HAT with offline store and sync on reconnect",
-          "OData over an SAP database with millions of records and transactional validation",
-          "Freight calculation and contract validation working offline"
-        ],
-        "businessImpact": [
-          "One app for web, mobile and fields with no signal",
-          "Purchases closed in the field, without returning to the office"
         ]
       },
       "leiloes-agrobold": {

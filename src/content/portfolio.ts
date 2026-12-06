@@ -77,18 +77,18 @@ export const experiences: Experience[] = [
   {
     id: "vale",
     company: "Vale",
-    startYM: "2026-05",
+    startYM: "2026-09",
   },
   {
     id: "domvs",
     company: "DOMVS IT",
-    startYM: "2025-11",
+    startYM: "2026-03",
   },
   {
     id: "ey",
     company: "EY (Ernst & Young)",
     logoUrl: "/assets/logos/ey.svg",
-    startYM: "2024-11",
+    startYM: "2025-02",
   },
   {
     id: "braskem",
@@ -223,7 +223,7 @@ export const skillGroups: SkillGroup[] = [
   },
   {
     id: "architecture",
-    items: ["Clean Core", "Extensibilidade side-by-side", "Brownfield Conversion (ECC → S/4HANA)", "Custom Code Migration", "SAP Activate", "Figma (pixel perfect)", "Transportes (TASK/TR)", "Azure DevOps", "Git"],
+    items: ["Clean Core", "Side-by-side Extensibility", "Brownfield Conversion (ECC to S/4HANA)", "Greenfield Implementation", "AMS", "SAP Activate", "Figma (pixel perfect)", "Transport Management (TASK/TR)", "Azure DevOps", "Git"],
   },
   {
     id: "web",

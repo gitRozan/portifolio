@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Nicolas Belchior | Senior ABAP Fiori Developer",
-    "description": "Nicolas Belchior, Senior SAP Fiori/BTP Developer. SAPUI5 Freestyle, RAP, SAP BTP, Integration Suite and Clean Core on ECC and S/4HANA projects (greenfield and brownfield). SAP Certified Fiori Application Developer and ABAP Cloud."
+    "title": "Nicolas Belchior | Senior SAP Full Stack Consultant (ABAP, Fiori, BTP)",
+    "description": "Nicolas Belchior, Senior SAP Full Stack Consultant. Classic and modern ABAP (RAP, CDS), Fiori/SAPUI5 and SAP BTP on ECC and S/4HANA greenfield, brownfield and AMS projects. SAP Certified Fiori and ABAP Cloud."
   },
   "nav": {
     "about": "About",
@@ -25,8 +25,8 @@
   },
   "about": {
     "kicker": "Vale · SAP Certified Fiori Application Developer · SAP Certified ABAP Cloud",
-    "headline": "From GAP to go-live: Fiori, RAP and BTP on greenfield and brownfield ECC and S/4HANA projects.",
-    "body": "I work on both sides of the SAP migration: I maintain and evolve the ECC that runs operations today and take that legacy to S/4HANA, through brownfield conversion, greenfield implementation or support (AMS).\n\nIn classic ABAP, I work with BAdIs, User Exits and Enhancement Points, ALV reports, SmartForms and Adobe Forms, and interfaces via BAPI, RFC and IDoc. In modern ABAP, I build with ABAP Cloud, RAP and CDS Views, exposing OData services (SEGW and RAP) to Fiori/SAPUI5 apps, Freestyle and Fiori Elements.\n\nOn brownfield projects, I adapt custom code to S/4HANA: remediating Z objects flagged by ATC, adjusting to data model simplifications and replacing old transactions with Fiori apps. On greenfield, I deliver GAPs from Technical Specification to go-live, through technical unit tests and integration testing. In support, I run root-cause analysis in production and fix through controlled DEV, QAS and PRD transports.\n\nOn SAP BTP, I build side-by-side extensions with CAP, Integration Suite, Destinations and Cloud Connector, and I have delivered SAPUI5 screens matching Figma prototypes. I follow Clean Core because well-isolated extensions make the next upgrade cheaper for the client.\n\nI have worked on projects in mining, petrochemicals, pharmaceuticals, retail, telecom and agribusiness.",
+    "headline": "I take ECC to S/4HANA with ABAP, Fiori and SAP BTP, from GAP to go-live.",
+    "body": "I work on both sides of the SAP migration: I maintain and evolve the ECC that runs operations today and take that legacy to S/4HANA, through brownfield conversion, greenfield implementation or support (AMS).\n\nIn classic ABAP, I work with BAdIs, User Exits and Enhancement Points, ALV reports, SmartForms and Adobe Forms, and interfaces via BAPI, RFC and IDoc. In modern ABAP, I build with ABAP Cloud, RAP and CDS Views, exposing OData services (SEGW and RAP) to Fiori/SAPUI5 apps, Freestyle and Fiori Elements.\n\nOn brownfield projects, I adapt custom code to S/4HANA: remediating Z objects flagged by ATC, adjusting to data model simplifications and replacing old transactions with Fiori apps. On greenfield, I deliver GAPs from Technical Specification to go-live, through technical unit tests and integration testing. In support, I run root-cause analysis in production and fix through controlled DEV, QAS and PRD transports.\n\nOn SAP BTP, I build side-by-side extensions with CAP, Integration Suite, Destinations and Cloud Connector, publish apps on SAP Build Work Zone and have delivered SAPUI5 screens matching Figma prototypes. I follow Clean Core because well-isolated extensions make the next upgrade cheaper for the client.\n\nI have worked on projects in mining, petrochemicals, pharmaceuticals, retail, telecom and agribusiness.",
     "locationLabel": "Base",
     "location": "Minas Gerais, Brazil · 100% remote",
     "photoAlt": "Professional photo of Nicolas Belchior",
@@ -34,17 +34,17 @@
     "photoLabel": "Portrait",
     "facts": {
       "xpLabel": "Focus",
-      "xpValue": "Greenfield · Brownfield · Support · AMS",
+      "xpValue": "Greenfield · Brownfield · AMS",
       "focusLabel": "Specialization",
-      "focusValue": "RAP · Fiori Freestyle · CAP · Clean Core",
+      "focusValue": "Classic ABAP and RAP · Fiori/SAPUI5 · SAP BTP · Clean Core",
       "stackLabel": "Core stack",
-      "stackValue": "SAP ECC · S/4HANA · Fiori/SAPUI5 · ABAP/RAP · CDS · OData · SAP BTP (CAP, Integration Suite) · HANA Cloud",
-      "signalValue": "SAP Certified Fiori Application Developer · Minas Gerais, Brazil · 100% remote"
+      "stackValue": "SAP ECC · S/4HANA · ABAP OO · RAP · CDS · OData · Fiori/SAPUI5 · SAP BTP (CAP, Integration Suite) · SAP HANA",
+      "signalValue": "SAP Certified Fiori Application Developer and ABAP Cloud · Minas Gerais, Brazil · 100% remote"
     }
   },
   "experience": {
     "title": "Experience",
-    "since": "ECC · S/4HANA · Fiori · BTP · Clean Core",
+    "since": "ECC · S/4HANA · ABAP · Fiori · BTP · Clean Core",
     "present": "Present",
     "year": "year",
     "years": "years",
@@ -92,42 +92,71 @@
     "experience": {
       "vale": {
         "role": "Senior SAP ABAP Fiori Developer (Brownfield Conversion)",
-        "start": "May 2026",
+        "start": "Sep 2026",
         "end": "Present",
         "highlights": [
           "Adapt ECC custom code to S/4HANA in the brownfield conversion, remediating Z objects flagged by ATC and adjusting to data model simplifications.",
           "Replace old transactions with Fiori apps and OData services (SEGW and RAP), such as the Unrealized Profit app, and take part in specification by proposing flow improvements.",
           "Rewrite critical reports with CDS Views and Open SQL after measuring the bottleneck in ST05 and SAT."
+        ],
+        "subtopics": [
+          {
+            "title": "Logistics, maintenance and modifications in the conversion",
+            "items": [
+              "Adapt SAP EWM and SAP Event Management developments to S/4HANA, keeping logistics integrations running after the conversion.",
+              "Adjust maintenance (MRO) developments to S/4HANA changes, preserving the business rules carried over from ECC.",
+              "Handle modifications and enhancements during the upgrade (SPAU/SPDD), returning to standard where possible and moving the rest to BAdIs."
+            ]
+          }
         ]
       },
       "domvs": {
         "role": "AI Developer and SAP Solutions",
-        "start": "Nov 2025",
-        "end": "May 2026",
+        "start": "Mar 2026",
+        "end": "Sep 2026",
         "highlights": [
           "Built artificial intelligence solutions for SAP support (AMS) environments, assisting ticket analysis and handling.",
-          "Set up end-to-end tests and automated reports to track every run.",
-          "Integrated the solutions with ECC and S/4HANA through SAP BTP, with CAP and Integration Suite."
+          "Integrated an e-commerce platform with SAP using CAP, Integration Suite and HANA Cloud, handling duplicate sales and financial reconciliation.",
+          "Helped structure the company's SAP practice, defining architecture for ECC, S/4HANA and SAP BTP."
+        ],
+        "subtopics": [
+          {
+            "title": "Building the SAP practice and greenfield products on SAP BTP",
+            "items": [
+              "Built greenfield products with SAP CAP: CDS model, HDI container on SAP HANA Cloud and Node.js handlers, packaged as MTA and deployed to Cloud Foundry with Approuter and XSUAA.",
+              "Integrated the products with ECC and S/4HANA using SAP Integration Suite (iFlows), API Management, Event Mesh, Destination Service and Cloud Connector."
+            ]
+          }
         ]
       },
       "ey": {
         "role": "Senior SAP ABAP Fiori Developer (S/4HANA Greenfield)",
-        "start": "Nov 2024",
-        "end": "Nov 2025",
+        "start": "Feb 2025",
+        "end": "Mar 2026",
         "highlights": [
           "Delivered GAPs on a greenfield S/4HANA project in the pharmaceutical industry, from Technical Specification to go-live, with RAP, CDS Views and Fiori.",
           "On SAP BTP, built controlled-substance sample management, with density-based unit conversion, a control ledger and traceability by invoice.",
           "Built maintenance KPI Fiori apps and a mobile maintenance order app, plus technical specs, technical unit tests, ATC remediation and SIT testing."
+        ],
+        "subtopics": [
+          {
+            "title": "RAP and ABAP Cloud",
+            "items": [
+              "Modeled RAP end to end in ABAP Cloud, with Behavior Definition and Behavior Implementation, draft, actions, determinations and validations.",
+              "Published OData V4 services with Service Definition and Service Binding, consumed by Fiori Elements with CDS Annotations, Metadata Extensions and Value Help.",
+              "Published the apps on SAP Build Work Zone and the S/4HANA Fiori Launchpad."
+            ]
+          }
         ]
       },
       "braskem": {
         "role": "Senior SAP Fiori / BTP Developer",
         "start": "May 2024",
-        "end": "Nov 2024",
+        "end": "Feb 2025",
         "highlights": [
           "Built SAPUI5 Freestyle apps on SAP BTP for the greenfield SAP ↔ Vendavo integration project, pixel perfect to the Figma prototype.",
           "Consumed SAP Integration Suite (iFlows) and ECC through Destinations and Cloud Connector, keeping the whole extension side-by-side under Clean Core.",
-          "Built and deployed to Cloud Foundry through SAP Business Application Studio."
+          "Built and deployed to Cloud Foundry through SAP Business Application Studio and published the apps on SAP Build Work Zone."
         ]
       },
       "spro": {
@@ -143,52 +172,52 @@
           {
             "title": "Client/Allocation: SSA (São Salvador Alimentos), Multi-module Technical Support",
             "items": [
-              "ECC and S/4HANA support in object-oriented and procedural ABAP: fixes in BAdIs, User Exits and Enhancement Points on standard modules, without breaking upgradeability.",
-              "SAP EWM: root-cause analysis of box scanning outside the intermediate position (parameter mismatch between QAS and PRD) and a fix separating scanning logic from balance checks.",
-              "CO-PA and MM: applied SAP Notes in DEV and QAS and handled contract and allocation tasks, with evidence and time tracking.",
-              "SAP to external system interfaces via BAPI, RFC, IDoc and Web Services, with error handling and traceable reprocessing.",
-              "ALV reports, Module Pool, SmartForms/Adobe Forms and BDC loads, plus fixes in CDS Views, OData services and ABAP logic.",
-              "Development in Eclipse ADT with TASK/TR transports and impact control across DEV, QAS and PRD.",
-              "SAP Asset Manager: technical configuration and extensions aligned to maintenance and asset management flows."
+              "Fixed BAdIs, User Exits and Enhancement Points on ECC and S/4HANA standard modules, in object-oriented and procedural ABAP, preserving upgradeability.",
+              "In SAP EWM, found the root cause of box scanning outside the intermediate position (a parameter that differed between QAS and PRD) and separated scanning logic from balance checks.",
+              "In CO-PA and MM, applied SAP Notes in DEV and QAS and handled contract and allocation tasks.",
+              "Maintained BAPI, RFC, IDoc and Web Services interfaces with traceable reprocessing.",
+              "Delivered ALV reports, Module Pool, SmartForms, Adobe Forms and BDC loads, developing in Eclipse ADT with TASK/TR transports.",
+              "Configured and extended SAP Asset Manager for maintenance and asset management flows."
             ]
           },
           {
             "title": "Client/Allocation: SIPAL, Agricultural Optimization and Export Control",
             "items": [
-              "SAPUI5/Fiori apps for agricultural management, exposing data through CDS Views, RAP and SAP Gateway (SEGW).",
-              "OData V2 and V4 services with standard service extensions, reducing coupling and rework across layers.",
-              "Support for the Export Control app: debug-based diagnosis of a document-linking block caused by an operation filter, with a process fix.",
-              "UX and performance tuning for fast execution by field and back-office teams."
+              "Built SAPUI5/Fiori agricultural management apps with data exposed through CDS Views, RAP and SAP Gateway (SEGW).",
+              "Extended standard OData V2 and V4 services, reusing what already existed across layers.",
+              "In the Export Control app, found through debugging the filter that hid the documents to link and fixed the process.",
+              "Tuned UX and performance of the screens used by field and office teams, following the Fiori Design Guidelines."
             ]
           },
           {
             "title": "Client/Allocation: IMCOPA, CT-e Receipt and Freight (GRC/Inbound)",
             "items": [
-              "Delivered the evolution of automatic freight registration from CT-e in the inbound flow (GRC), including CT-e with tolls charged outside the document.",
-              "Reviewed the freight ICMS tax base rule after the fiscal change on tolls, aligned with the functional team.",
-              "QAS homologation with test CT-e and follow-up through functional validation and release to production."
+              "Delivered automatic freight registration from CT-e in the inbound flow (GRC), including CT-e with tolls charged outside the document.",
+              "Reviewed the freight ICMS tax base rule with the functional team after the fiscal change on tolls.",
+              "Tested in QAS with test CT-e through release to production."
             ]
           },
           {
             "title": "Client/Allocation: BRF, AppGrãos",
             "items": [
-              "Hybrid SAPUI5 (HAT) multichannel app, covering web, mobile, online and offline, for commodity purchasing, running in the field with no signal and syncing on reconnect.",
-              "OData integration over an SAP database holding millions of records, with validation and transactional traceability on every sync.",
-              "Delivery and evolution of critical flows (freight calculation, contract validations) executable by the buyer directly in the field."
+              "Built the hybrid SAPUI5 (HAT) app used on the web, on mobile and offline for commodity purchasing, syncing when the connection returns.",
+              "Integrated an SAP database holding millions of records via OData, validating every sync.",
+              "Delivered the freight calculation and contract validation flows the buyer runs right in the field.",
+              "Served as focal Freestyle front-end developer on the implementation project run under SAP Activate."
             ]
           },
           {
             "title": "Client/Allocation: LIGGA",
             "items": [
-              "Support and evolution of SAP solutions, focusing on technical fixes, stability, and continuous improvement in production."
+              "Supported and evolved SAP applications in production, with technical fixes and continuous improvements."
             ]
           },
           {
             "title": "Multi-client AMS portfolio: Fazendão, Nova Agri, Multilog, FGM, BRFértil, mBRF and C.VALE",
             "items": [
-              "Handled incidents and enhancement requests in ABAP, Fiori and OData, prioritized by criticality.",
-              "Handled jobs and processing queues, variable parameters (STVARV) and transit invoice PDF generation.",
-              "Recorded evidence, questions and hours per ticket, with controlled transport to production."
+              "Handled incidents and improvements in ABAP, Fiori and OData, prioritized by criticality.",
+              "Handled jobs and processing queues, STVARV parameters and the transit invoice PDF.",
+              "Recorded evidence and hours per ticket, with the backlog in Azure DevOps, and transported fixes to production."
             ]
           }
         ]
@@ -217,23 +246,15 @@
         "end": "Mar 2021",
         "highlights": [
           "Built a SAPUI5 fleet management cockpit with data on SAP HANA Cloud and Detran lookups.",
-          "Integrated an e-commerce platform with SAP using CAP, Integration Suite and HANA Cloud, handling duplicate sales and financial reconciliation."
+          "Built SAPUI5 Freestyle and Fiori Elements apps for ECC and S/4HANA, published to the Fiori Launchpad, with SAP Web IDE and Business Application Studio on BTP Neo."
         ],
         "subtopics": [
           {
             "title": "Project: Vehicle Management Cockpit (ACCÇÃO)",
             "items": [
-              "Modular SAPUI5 freestyle applications for fleet management (drivers, vehicles, and operational data) consuming OData exposed from ECC/S/4HANA.",
-              "Persistence and querying on SAP HANA Cloud, focused on responsiveness and consistent data for decision-making.",
-              "SAP BTP integrations and validations to orchestrate flows between the Fiori front end and ECC/S/4HANA back end, with end-to-end traceability."
-            ]
-          },
-          {
-            "title": "Domvs IT: Building the SAP cell and greenfield products on SAP BTP",
-            "items": [
-              "Structured the SAP practice: technical prospecting and solution architecture across ECC, S/4HANA and SAP BTP.",
-              "Greenfield products on SAP BTP with SAP CAP: CDS model, HDI container on SAP HANA Cloud and Node.js service handlers, packaged as MTA and deployed to Cloud Foundry with Approuter and XSUAA.",
-              "Integration with ECC/S/4HANA landscapes via SAP Integration Suite (iFlows), API Management, Event Mesh, Destination Service and Cloud Connector, under Clean Core."
+              "Built modular SAPUI5 Freestyle apps for drivers, vehicles and operational data, consuming OData from ECC and S/4HANA.",
+              "Stored and queried fleet data on SAP HANA Cloud.",
+              "Orchestrated validations between the Fiori front end and the SAP back end on SAP BTP, tracing every call."
             ]
           }
         ]
@@ -268,109 +289,109 @@
     "projects": {
       "cockpit-veiculos": {
         "title": "Vehicle Management Cockpit (ACCÇÃO)",
-        "summary": "Near real-time fleet visibility with automatic validations and Detran integration.",
+        "summary": "SAPUI5 cockpit with near real-time fleet status, validating vehicles directly with Detran.",
         "technicalDeepDive": [
-          "SAPUI5 Freestyle consuming OData services exposed by SAP ECC/S/4HANA for fleet, driver and vehicle data.",
-          "Persistence and querying on SAP HANA Cloud via SAP BTP, orchestrating the Fiori front end with the SAP back end.",
-          "Detran integration for near real-time vehicle status validation, with per-call error handling."
+          "SAPUI5 Freestyle consuming OData from SAP ECC and S/4HANA for fleet, drivers and vehicles",
+          "Data on SAP HANA Cloud via SAP BTP, orchestrating the Fiori front end and SAP back end",
+          "Detran lookups to validate vehicle status, with per-call error handling"
         ],
         "businessImpact": [
-          "Near real-time fleet visibility, replacing manual spreadsheet-by-spreadsheet lookups.",
-          "Less rework reconciling operational data against official Detran status."
+          "Fleet status in one place, without checking spreadsheet by spreadsheet",
+          "Less rework reconciling operational data with official Detran status"
         ]
       },
       "integracao-ecommerce-domvs": {
         "title": "E-commerce Integration (Domvs IT)",
-        "summary": "Eliminated duplicate sales and automated financial reconciliation between SAP and e-commerce platform.",
+        "summary": "Integration between SAP and an e-commerce platform that ended duplicate sales and automated financial reconciliation.",
         "technicalDeepDive": [
-          "SAP CAP as a service layer and data modeling",
-          "SAP Integration Suite (iFlows) for orchestration and end-to-end traceability",
-          "Auxiliary tables in SAP HANA Cloud for transactional integrity and persistence",
-          "Rules for duplicate detection/cleanup and receivables reconciliation"
+          "SAP CAP as service layer and data model",
+          "SAP Integration Suite (iFlows) to orchestrate and trace every integration",
+          "Helper tables on SAP HANA Cloud to keep transactions consistent",
+          "Rules to detect and clean duplicates and reconcile receivables"
         ],
         "businessImpact": [
-          "More reliable and automated financial reconciliation",
-          "Less rework and fewer inconsistencies between SAP and the external platform"
+          "Automated financial reconciliation between SAP and e-commerce",
+          "Duplicate sales stopped before reaching finance"
         ]
       },
       "sipal-otimizacao-agricola": {
         "title": "SIPAL Agricultural Optimization",
-        "summary": "Modernized field agricultural processes with Fiori apps and consistent data via CDS/RAP.",
+        "summary": "Fiori apps for agricultural field processes, with consistent data through CDS Views and RAP.",
         "technicalDeepDive": [
-          "CDS Views and RAP services exposed via SAP Gateway (SEGW), with OData V2 and V4 depending on the consumer.",
-          "ABAP layer for business rules and field validations before persistence.",
-          "Fiori apps with simplified UX for field teams working over unstable connections."
+          "CDS Views and RAP services exposed through SAP Gateway (SEGW), as OData V2 or V4 depending on the consumer",
+          "Business rules and validations in ABAP before saving",
+          "Simple Fiori screens for field teams on unstable connections"
         ],
         "businessImpact": [
-          "Standardized field processes across teams, reducing execution variance per user.",
-          "End-to-end traceability of agricultural operations, from entry to lookup."
+          "Same field process across teams, regardless of who runs it",
+          "Agricultural operations traceable from entry to query"
         ]
       },
       "imcopa-cte-frete": {
         "title": "CT-e Receipt and Freight ICMS (IMCOPA)",
-        "summary": "Delivery of automatic freight registration from CT-e in the inbound flow (GRC), including CT-e with tolls charged outside and a review of the ICMS tax base.",
+        "summary": "Automatic freight registration from CT-e in the inbound flow (GRC), with tolls charged outside and a revised ICMS tax base.",
         "technicalDeepDive": [
           "Inbound CT-e flow via GRC with automatic freight registration",
-          "Handling CT-e with tolls charged outside the document",
-          "Freight ICMS tax base rule reviewed after the fiscal change",
-          "QAS homologation with test CT-e, together with the functional team"
+          "CT-e with tolls charged outside the document",
+          "Freight ICMS tax base revised after the fiscal change",
+          "QAS testing with test CT-e alongside the functional team"
         ],
         "businessImpact": [
-          "CT-e with tolls covered by automatic freight registration",
-          "ICMS tax base aligned with the current fiscal rule"
+          "CT-e with tolls now covered by automatic freight registration",
+          "ICMS tax base in line with the current fiscal rule"
         ]
       },
       "ssa-sustentacao-multimodulo": {
         "title": "Multi-module SAP Support (SSA)",
-        "summary": "Technical support for ECC and S/4HANA across EWM, CO-PA, MM and Asset Manager, with root-cause analysis, SAP Notes and controlled transports.",
+        "summary": "ECC and S/4HANA support across EWM, CO-PA, MM and Asset Manager, with root-cause analysis, SAP Notes and controlled transports.",
         "technicalDeepDive": [
-          "EWM scanning root cause: parameter mismatch between QAS and PRD",
-          "SAP Notes applied in DEV and QAS (CO-PA) with evidence per ticket",
-          "BAdIs, User Exits and Enhancement Points without breaking upgradeability",
-          "Interfaces via BAPI, RFC, IDoc and Web Services with traceable reprocessing"
+          "EWM scanning root cause, a parameter that differed between QAS and PRD",
+          "CO-PA SAP Notes applied in DEV and QAS with evidence per ticket",
+          "BAdIs, User Exits and Enhancement Points preserving upgradeability",
+          "BAPI, RFC, IDoc and Web Services interfaces with traceable reprocessing"
         ],
         "businessImpact": [
-          "Traceable fixes from incident to production transport",
-          "Scanning separated from balance checks, reducing regressions in the process"
+          "Every fix traced from incident to production transport",
+          "Scanning separated from balance checks, with fewer regressions in the process"
         ]
       },
       "appgraos-brf": {
         "title": "AppGrãos (BRF)",
-        "summary": "Multichannel app (web, mobile, online and offline) for commodity purchasing over an SAP database with millions of records, working in the field with no signal.",
+        "summary": "SAPUI5 app to buy commodities on the web, on mobile and offline in the field, on top of an SAP database with millions of records.",
         "technicalDeepDive": [
           "SAPUI5 on HAT with offline store and sync on reconnect",
-          "OData over an SAP database with millions of records, with transactional validation",
-          "Freight calculation and contract validation flows executable offline"
+          "OData over an SAP database with millions of records and transactional validation",
+          "Freight calculation and contract validation working offline"
         ],
         "businessImpact": [
-          "A single app covers web, mobile and disconnected field work",
-          "Purchase decisions closed in the field, without returning to the office"
+          "One app for web, mobile and fields with no signal",
+          "Purchases closed in the field, without returning to the office"
         ]
       },
       "leiloes-agrobold": {
         "title": "AgroBold Auctions",
-        "summary": "Auction platform with real-time bidding over WebSocket, with low latency for a high event rate.",
+        "summary": "Auction platform with real-time bidding over WebSocket.",
         "technicalDeepDive": [
-          "WebSocket integration for real-time bids",
-          "PHP backend for rules and persistence",
-          "Responsive UI for high event throughput"
+          "WebSocket for real-time bidding",
+          "PHP back end for rules and persistence",
+          "Responsive interface that updates on every bid"
         ],
         "businessImpact": [
-          "Higher engagement with lower latency",
-          "More transparent auction process"
+          "Participants follow every bid as it happens",
+          "A more transparent auction process for buyers"
         ]
       },
       "leilao-cotas": {
         "title": "Quota Auction",
-        "summary": "Serverless mobile app for investment quota management with auto-scaling and AWS integration.",
+        "summary": "Serverless mobile app on AWS for managing quota investments.",
         "technicalDeepDive": [
-          "Serverless architecture to scale on demand",
-          "Mobile app UX focused on data and security",
-          "Integration with AWS managed services"
+          "Serverless architecture that scales with demand",
+          "React Native mobile app focused on data and security",
+          "AWS managed services"
         ],
         "businessImpact": [
-          "Costs proportional to usage",
-          "Fast delivery of new features"
+          "Cost proportional to usage",
+          "New features shipped without managing servers"
         ]
       }
     },

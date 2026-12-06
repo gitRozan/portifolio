@@ -17,16 +17,16 @@
   },
   "hero": {
     "name": "Nicolas Belchior",
-    "role": "Desenvolvedor ABAP Fiori Senior | RAP, BTP, CAP e Clean Core",
+    "role": "Consultor SAP Full Stack Sênior | ABAP, RAP, Fiori/SAPUI5 e SAP BTP | S/4HANA e ECC",
     "ctaContact": "Fale comigo",
     "ctaDownload": "Baixar CV",
     "cvFormatWord": "Versão DOCX",
     "cvFormatPdf": "Versão PDF"
   },
   "about": {
-    "kicker": "Braskem · SAP Certified Fiori Application Developer · SAP Certified ABAP Cloud",
+    "kicker": "Vale · SAP Certified Fiori Application Developer · SAP Certified ABAP Cloud",
     "headline": "Do GAP ao go-live: Fiori, RAP e BTP em projetos greenfield e brownfield ECC e S/4HANA.",
-    "body": "Desenvolvedor SAP Fiori/BTP Sênior, atualmente no projeto greenfield de integração SAP ↔ Vendavo na Braskem. Percorro o ciclo de entrega (análise, especificação técnica, sprint e entrega funcional) sem modificação do standard, sob as diretrizes de Clean Core.\n\nNo front-end, construo experiências Fiori/SAPUI5 Freestyle e Fiori Elements alinhadas às Design Guidelines, com fidelidade pixel perfect a protótipos em Figma. No back-end, modelo com RAP, ABAP Cloud e CDS Views, priorizando contratos OData sólidos, performance e rastreabilidade.\n\nNo SAP BTP, entrego soluções com BAS, CAP, Integration Suite, Destinations e HANA Cloud. Tenho vivência em conversão brownfield ECC → S/4HANA (EWM, Event Management e manutenção), soluções fiscais de ICMS para telecom e sustentação de produção em varejo de alta volumetria. Também desenvolvo soluções com I.A. aplicadas à sustentação SAP.",
+    "body": "Trabalho com SAP dos dois lados da migração: mantenho e evoluo o ECC que roda a operação hoje e levo esse legado para o S/4HANA, em conversão brownfield, implantação greenfield ou sustentação (AMS).\n\nNo ABAP clássico, atuo com BAdIs, User Exits e Enhancement Points, relatórios ALV, SmartForms e Adobe Forms, e interfaces via BAPI, RFC e IDoc. No ABAP moderno, desenvolvo com ABAP Cloud, RAP e CDS Views, expondo serviços OData (SEGW e RAP) para apps Fiori/SAPUI5, Freestyle e Fiori Elements.\n\nEm projetos brownfield, adequo o código customizado ao S/4HANA: remediação de objetos Z apontados pelo ATC, ajustes às simplificações do modelo de dados e troca de transações antigas por apps Fiori. Em greenfield, entrego GAPs da Especificação Técnica ao go-live, passando por TUT e testes integrados. Na sustentação, faço análise de causa raiz em produção e corrijo com transporte controlado entre DEV, QAS e PRD.\n\nNo SAP BTP, construo extensões side-by-side com CAP, Integration Suite, Destinations e Cloud Connector, e já entreguei telas SAPUI5 fiéis a protótipos do Figma. Sigo Clean Core porque extensão bem isolada deixa o próximo upgrade mais barato para o cliente.\n\nJá atuei em projetos de mineração, petroquímica, indústria farmacêutica, varejo, telecom e agronegócio.",
     "locationLabel": "Base",
     "location": "Minas Gerais, Brasil · 100% remoto",
     "photoAlt": "Foto profissional de Nicolas Belchior",
@@ -90,66 +90,54 @@
   },
   "content": {
     "experience": {
-      "braskem": {
-        "role": "Desenvolvedor SAP Fiori / BTP Sênior (SAPUI5 Freestyle, Integration Suite)",
+      "vale": {
+        "role": "Desenvolvedor SAP ABAP Fiori Sênior (Conversão Brownfield)",
         "start": "Mai 2026",
         "end": "Presente",
         "highlights": [
-          "Atuo no projeto greenfield de integração do SAP com a plataforma de pricing Vendavo, desenvolvendo aplicações SAPUI5 Freestyle no SAP BTP.",
-          "Implemento as telas com fidelidade pixel perfect ao protótipo em Figma aprovado pelo negócio, mantendo aderência às Fiori Design Guidelines e componentização reaproveitável.",
-          "Consumo serviços expostos pelo SAP Integration Suite (iFlows) e pelo SAP ECC via Destination Service e Cloud Connector, desacoplando front-end, middleware e back-end.",
-          "Desenvolvo, faço build e deploy das aplicações no SAP BTP (Cloud Foundry) com SAP Business Application Studio (BAS), empacotadas como MTA com Approuter e XSUAA.",
-          "Mantenho toda a extensão side-by-side no BTP, seguindo as diretrizes de Clean Core e sem modificações no standard do ECC."
+          "Adequo o código customizado do ECC ao S/4HANA na conversão brownfield, remediando objetos Z apontados pelo ATC e ajustando às simplificações do modelo de dados.",
+          "Troco transações antigas por apps Fiori e serviços OData (SEGW e RAP), como o app de Lucro Não Realizado, e participo da especificação propondo melhorias de fluxo.",
+          "Reescrevo relatórios críticos com CDS Views e Open SQL depois de medir o gargalo no ST05 e no SAT."
         ]
       },
       "domvs": {
-        "role": "Desenvolvedor de I.A. e Soluções SAP (BTP, CAP, Integration Suite)",
+        "role": "Desenvolvedor de I.A. e Soluções SAP",
         "start": "Nov 2025",
         "end": "Mai 2026",
         "highlights": [
-          "Desenvolvi soluções com inteligência artificial aplicadas à sustentação (AMS) de ambientes SAP, apoiando análise e atendimento de chamados com automação.",
-          "Estruturei testes end-to-end e relatórios automatizados da solução, garantindo rastreabilidade das execuções e estabilidade das entregas.",
-          "Integrei as soluções com landscapes ECC e S/4HANA via SAP BTP, SAP CAP e Integration Suite (iFlows), sob as diretrizes de Clean Core.",
-          "Mantive persistência e serviços em SAP HANA Cloud com Node.js, publicados no Cloud Foundry com Approuter e XSUAA."
+          "Desenvolvi soluções de inteligência artificial para a sustentação (AMS) de ambientes SAP, apoiando a análise e o atendimento de chamados.",
+          "Montei testes end-to-end e relatórios automatizados para acompanhar cada execução.",
+          "Integrei as soluções a ECC e S/4HANA pelo SAP BTP, com CAP e Integration Suite."
         ]
       },
       "ey": {
-        "role": "Desenvolvedor SAP ABAP Fiori Sênior (S/4HANA Greenfield, BTP, Fiori)",
+        "role": "Desenvolvedor SAP ABAP Fiori Sênior (S/4HANA Greenfield)",
         "start": "Nov 2024",
         "end": "Nov 2025",
         "highlights": [
-          "Atuei na fábrica de software de um projeto greenfield SAP S/4HANA para a indústria farmacêutica, entregando dezenas de GAPs da especificação técnica ao go-live, dentro do calendário de sprints do cliente.",
-          "Desenvolvi integralmente no SAP BTP o GAP de Gestão de Amostra de Controlados (partes A e B), com relatório de movimentações, conversão de unidades por densidade, livro de controle e rastreabilidade por documento fiscal.",
-          "Construí apps Fiori de KPIs de manutenção (tempos disponíveis, indicadores, peso e métricas) com filtros por centro, área operacional, localização e equipamento.",
-          "Entreguei app mobile para ordens de manutenção, com apontamento, catálogo de resultados e causa de desvio.",
-          "Implementei relatórios de cargas enviadas, caixa de amostra e impressão de etiqueta de caixa, integrados ao core S/4HANA sem modificação do standard.",
-          "Elaborei Especificações Técnicas (ET) e Testes Unitários Técnicos (TUT), executei remediação de ATC, validação de transportes e participei de testes SIT e War Room, além do apoio ao time funcional."
+          "Entreguei GAPs de um projeto greenfield S/4HANA na indústria farmacêutica, da Especificação Técnica ao go-live, com RAP, CDS Views e Fiori.",
+          "No SAP BTP, construí a gestão de amostras de substâncias controladas, com conversão de unidades por densidade, livro de controle e rastreio por nota fiscal.",
+          "Desenvolvi apps Fiori de indicadores de manutenção e um app mobile de ordens, além de ET, TUT, remediação de ATC e testes SIT."
         ]
       },
-      "vale": {
-        "role": "Desenvolvedor SAP ABAP Fiori Sênior (Conversão Brownfield S/4HANA)",
+      "braskem": {
+        "role": "Desenvolvedor SAP Fiori / BTP Sênior",
         "start": "Mai 2024",
         "end": "Nov 2024",
         "highlights": [
-          "Atuei na migração brownfield do SAP ECC para o SAP S/4HANA, adaptando os desenvolvimentos customizados ao novo ecossistema e aproveitando a conversão para melhorar os fluxos de negócio.",
-          "Participei ativamente da especificação e do desenvolvimento, propondo e implementando melhorias que simplificaram processos e reduziram etapas manuais dos usuários.",
-          "Desenvolvi apps Fiori (Freestyle e Fiori Elements) e serviços OData (SEGW e RAP), como o app de Lucro Não Realizado, em substituição a transações legadas.",
-          "Adequei código legado ao S/4HANA (adaptability): remediação de objetos Z, ajustes às simplificações do modelo de dados e substituição de tabelas e transações obsoletas.",
-          "Otimizei transações e relatórios críticos com análise de performance via ST05 e SAT, reescrevendo acessos com CDS Views e Open SQL moderno."
+          "Construí apps SAPUI5 Freestyle no SAP BTP para o projeto greenfield de integração SAP ↔ Vendavo, fiéis pixel a pixel ao protótipo do Figma.",
+          "Consumi o SAP Integration Suite (iFlows) e o ECC por Destinations e Cloud Connector, com a extensão toda side-by-side, seguindo Clean Core.",
+          "Fiz build e deploy no Cloud Foundry pelo SAP Business Application Studio."
         ]
       },
       "spro": {
-        "role": "Consultor SAP Full Stack (FIORI/ABAP/BTP/RAP)",
+        "role": "Consultor SAP Full Stack (Fiori/ABAP/BTP/RAP)",
         "start": "Mai 2022",
         "end": "Mai 2024",
         "highlights": [
-          "Atuei como consultor SAP Full Stack em uma consultoria com carteira multi-cliente (agronegócio, alimentos e logística), alternando entre implementação, evolução e sustentação AMS em ambientes ECC e S/4HANA.",
-          "Desenvolvi e mantive aplicações SAP Fiori UI5 Freestyle e Fiori Elements aderentes às Fiori Design Guidelines (SAP BAS, VS Code e Web IDE), publicadas no SAP Fiori Launchpad.",
-          "Modelei CDS Views e serviços RAP e SEGW (OData V2 e V4) consumidos por aplicações em produção nos clientes SIPAL, BRF e SSA.",
-          "Conduzi a sustentação AMS de ponta a ponta: diagnóstico de incidentes em CDS, OData e ABAP, aplicação de SAP Notes, correção e transporte controlado DEV, QAS e PRD.",
-          "Atuei como desenvolvedor front-end focal em Freestyle em projeto de implementação sob SAP Activate, com híbridos Fiori Elements e extensões Freestyle (template padrão nas listagens, código customizado só nas exceções).",
-          "Entreguei soluções SAP Mobile Hybrid (HAT e Asset Manager) com operação offline em campo.",
-          "Geri o ciclo de desenvolvimento em Azure DevOps, do backlog ao transporte, sem modificação do standard, sob as diretrizes de Clean Core."
+          "Desenvolvi e sustentei apps Fiori/RAP de SIPAL, BRF e SSA, com CDS Views, OData (RAP e SEGW) e transporte controlado entre DEV, QAS e PRD.",
+          "Criei um app híbrido SAPUI5 offline (BRF AppGrãos) para compra de commodities em campo, sincronizando com uma base SAP de milhões de registros.",
+          "Na sustentação AMS de vários clientes, corrigi incidentes de EWM, CO-PA e CT-e/GRC em BAdIs, User Exits, ALV, SmartForms e interfaces BAPI/RFC/IDoc."
         ],
         "subtopics": [
           {
@@ -206,14 +194,12 @@
         ]
       },
       "thomson-reuters": {
-        "role": "Desenvolvedor SAP Full Stack (JavaScript/SAPUI5 em Neo, HANA nativo, Fiscal/ICMS)",
+        "role": "Desenvolvedor SAP Full Stack (Fiscal/ICMS)",
         "start": "Set 2021",
         "end": "Mai 2022",
         "highlights": [
-          "Desenvolvi e sustentei soluções fiscais de apuração de ICMS e FECP (Tax One for SAP) para clientes enterprise, com destaque para a Vivo (Telefônica).",
-          "No front-end, evoluí aplicações HTML5/SAPUI5 em JavaScript sobre o SAP Cloud Platform (Neo) com SAP Web IDE, cuidando de deploy, estabilidade e performance.",
-          "No banco, desenvolvi e otimizei objetos SAP HANA nativos (calculation views e table functions) para o detalhamento de notas e ajustes automáticos, com ganhos de performance em alto volume de documentos fiscais.",
-          "Diagnostiquei e corrigi incidentes críticos em produção, validando divergências entre resumo de apuração, ajustes e notas fiscais para garantir o compliance tributário."
+          "Trabalhei na apuração de ICMS e FECP de clientes como a Vivo, desenvolvendo e otimizando calculation views e table functions no SAP HANA.",
+          "Evoluí apps SAPUI5 em JavaScript no SAP Cloud Platform (Neo) e corrigi incidentes de produção ligados a divergências de apuração."
         ]
       },
       "ibm": {
@@ -221,21 +207,17 @@
         "start": "Mar 2021",
         "end": "Set 2021",
         "highlights": [
-          "Atuei no desenvolvimento e sustentação SAP ABAP e Fiori do projeto Americanas, em ambiente de varejo de altíssima volumetria e criticidade.",
-          "Entreguei melhorias evolutivas e correções em programas ABAP OO, enhancements (BAdIs, User Exits) e interfaces via BAPI, RFC e IDoc.",
-          "Otimizei relatórios e jobs de alto volume com análise via ST05 e SAT, eliminando gargalos em processamentos críticos.",
-          "Desenvolvi e ajustei apps Fiori/SAPUI5 e serviços OData (SEGW) consumidos pelas áreas de negócio."
+          "Sustentei ABAP e Fiori no varejo da Americanas, otimizando jobs e relatórios de alto volume com ST05 e SAT.",
+          "Entreguei melhorias em ABAP OO, enhancements (BAdIs e User Exits) e interfaces BAPI, RFC e IDoc, além de apps Fiori/OData."
         ]
       },
       "ztg": {
-        "role": "Consultor SAPUI5 / Full Stack JavaScript (Fiori, BTP Neo/BAS)",
+        "role": "Consultor SAP Fiori",
         "start": "Mar 2020",
         "end": "Mar 2021",
         "highlights": [
-          "Aplicações SAPUI5 Freestyle e Fiori Elements para ECC e S/4HANA, com aderência às Fiori Design Guidelines e deploy no SAP Fiori Launchpad (FLP).",
-          "SAP BTP (Neo) com SAP Web IDE e Business Application Studio (BAS), cobrindo desenvolvimento, deploy e sustentação.",
-          "Integrações com back-end SAP via SAP Gateway (SEGW) e OData V2, com contratos claros e desacoplamento entre UI, serviços e dados.",
-          "Componentes e controles SAPUI5 customizados, com contribuições full stack em JavaScript/TypeScript e Node.js."
+          "Desenvolvi um cockpit SAPUI5 de gestão de frota com dados em SAP HANA Cloud e consulta ao Detran.",
+          "Integrei uma plataforma de e-commerce ao SAP com CAP, Integration Suite e HANA Cloud, tratando vendas duplicadas e conciliação financeira."
         ],
         "subtopics": [
           {
@@ -257,21 +239,21 @@
         ]
       },
       "agrobold": {
-        "role": "Desenvolvedor Web (React/Node/Vue)",
+        "role": "Desenvolvedor Web",
         "start": "Mai 2019",
         "end": "Mar 2020",
         "highlights": [
-          "Sistemas web MVC para plataforma de leilões em Vue.js e PHP, com lances em tempo real via WebSocket.",
-          "Integrações com APIs externas (WhatsApp, Instagram) e regras de negócio sobre MySQL."
+          "Desenvolvi a plataforma de leilões em Vue.js e PHP, com lances em tempo real via WebSocket.",
+          "Integrei WhatsApp e Instagram às regras de negócio em MySQL."
         ]
       },
       "compilart": {
-        "role": "Analista de Sistemas (Sistemas de Gestão/ERP)",
+        "role": "Analista de Desenvolvimento de Sistemas",
         "start": "Mar 2018",
         "end": "Abr 2019",
         "highlights": [
-          "Sistemas de gestão/ERP para comércio local (comandas, NFC-e, rotinas fiscais) com JavaScript, React, Vue e MySQL.",
-          "Relatórios fiscais e gerenciais (DRE, Sintegra) e customizações por cliente."
+          "Desenvolvi sistemas de gestão para comércio local, com emissão de NFC-e e relatórios DRE e Sintegra, em JavaScript, React e MySQL.",
+          "Fiz customizações por cliente e suporte técnico."
         ]
       },
       "alastra": {
@@ -279,7 +261,7 @@
         "start": "Jan 2018",
         "end": "Fev 2018",
         "highlights": [
-          "Melhorias de layout e usabilidade com HTML/CSS/JavaScript (trabalho voluntário)."
+          "Ajustei layout e usabilidade do site do Instituto Alziras em HTML, CSS e JavaScript, como voluntário."
         ]
       }
     },

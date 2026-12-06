@@ -596,6 +596,52 @@ function collectLinks(doc: Document, root: Element): LinkRect[] {
   return links;
 }
 
+type WordRect = { text: string; x: number; y: number; w: number; h: number };
+
+/**
+ * Posicao de cada palavra visivel, para a camada de texto invisivel do PDF.
+ * Coluna principal primeiro: o ATS le o nome, o titulo e a experiencia antes da lateral.
+ */
+function collectWords(doc: Document, root: Element): WordRect[] {
+  const rootRect = root.getBoundingClientRect();
+  const blocks = [...root.querySelectorAll("main.content"), ...root.querySelectorAll("aside.sidebar")];
+  const range = doc.createRange();
+  const words: WordRect[] = [];
+  for (const block of blocks.length ? blocks : [root]) {
+    const walker = doc.createTreeWalker(block, NodeFilter.SHOW_TEXT);
+    for (let node = walker.nextNode(); node; node = walker.nextNode()) {
+      const text = node.nodeValue ?? "";
+      const parent = node.parentElement;
+      if (!parent || !text.trim()) continue;
+      const style = doc.defaultView?.getComputedStyle(parent);
+      if (style && (style.visibility === "hidden" || style.display === "none")) continue;
+      const re = /\S+/g;
+      let m: RegExpExecArray | null;
+      while ((m = re.exec(text))) {
+        range.setStart(node, m.index);
+        range.setEnd(node, m.index + m[0].length);
+        const r = range.getBoundingClientRect();
+        if (r.width < 0.5 || r.height < 0.5) continue;
+        words.push({ text: m[0], x: r.left - rootRect.left, y: r.top - rootRect.top, w: r.width, h: r.height });
+      }
+    }
+  }
+  return words;
+}
+
+/** As fontes padrao do jsPDF so codificam Latin-1; o resto vira equivalente ASCII. */
+function toPdfLatin1(s: string): string {
+  return s
+    .replace(/↔/g, "<->")
+    .replace(/→/g, "->")
+    .replace(/[–—]/g, "-")
+    .replace(/[‘’]/g, "'")
+    .replace(/[“”]/g, '"')
+    .replace(/…/g, "...")
+    .replace(/•/g, "-")
+    .replace(/[^\x20-\x7E -ÿ]/g, "");
+}
+
 export async function downloadPDF(html: string, filename: string): Promise<void> {
   const safeName = filename.toLowerCase().endsWith(".pdf") ? filename : `${filename}.pdf`;
 
@@ -630,6 +676,7 @@ export async function downloadPDF(html: string, filename: string): Promise<void>
     if (!pageRoot) throw new Error("CV root not found");
 
     const allLinks = collectLinks(doc, pageRoot);
+    const allWords = collectWords(doc, pageRoot);
 
     const canvas = await html2canvas(pageRoot, {
       backgroundColor: "#ffffff",
@@ -667,7 +714,7 @@ export async function downloadPDF(html: string, filename: string): Promise<void>
       ctx.fillRect(0, 0, sliceCanvas.width, sliceH);
       ctx.drawImage(canvas, 0, renderedPx, canvas.width, sliceH, 0, 0, canvas.width, sliceH);
 
-      const imgData = sliceCanvas.toDataURL("image/jpeg", 0.95);
+      const imgData = sliceCanvas.toDataURL("image/jpeg", 0.85);
       const sliceHeightMm = sliceH * pxToMm;
 
       if (pageIndex > 0) pdf.addPage();
@@ -691,6 +738,23 @@ export async function downloadPDF(html: string, filename: string): Promise<void>
         const hMm = (clippedBottom - clippedTop) * pxToMm;
 
         pdf.link(xMm, yMm, wMm, hMm, { url: link.href });
+      }
+
+      // Camada de texto invisivel sobre a imagem: o ATS le e o recrutador consegue buscar e copiar.
+      pdf.setFont("helvetica", "normal");
+      for (const word of allWords) {
+        const topPx = word.y * canvasScale;
+        if (topPx < sliceTopPx || topPx >= sliceBottomPx) continue;
+        const text = toPdfLatin1(word.text);
+        if (!text) continue;
+        const hMm = word.h * canvasScale * pxToMm;
+        const wMm = word.w * canvasScale * pxToMm;
+        pdf.setFontSize(Math.max(1, (hMm / 0.3528) * 0.8));
+        const natural = pdf.getTextWidth(text);
+        pdf.text(text, marginMm + word.x * canvasScale * pxToMm, marginMm + (topPx - sliceTopPx) * pxToMm + hMm * 0.8, {
+          renderingMode: "invisible",
+          horizontalScale: natural > 0 ? wMm / natural : 1,
+        });
       }
 
       renderedPx = breakPx;

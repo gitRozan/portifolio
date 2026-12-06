@@ -199,8 +199,8 @@ export function PortfolioPage() {
   // ATS-safe: sem "&", sem espacos, sem acentos, sem data (nome nao envelhece).
   const cvFileName = (ext: string) =>
     locale === "pt"
-      ? `Nicolas_Belchior_Desenvolvedor_ABAP_Fiori_Senior.${ext}`
-      : `Nicolas_Belchior_Senior_ABAP_Fiori_Developer.${ext}`;
+      ? `Nicolas_Belchior_Consultor_SAP_Full_Stack_Senior.${ext}`
+      : `Nicolas_Belchior_Senior_SAP_Full_Stack_Consultant.${ext}`;
 
   const handleDownloadCV = async () => {
     const cvData = await getCvData();

@@ -287,17 +287,86 @@
       }
     },
     "projects": {
-      "cockpit-veiculos": {
-        "title": "Cockpit de Gerenciamento de Veículos (ACCÇÃO)",
-        "summary": "Cockpit SAPUI5 com o status da frota quase em tempo real, validando os veículos direto no Detran.",
+      "substancias-controladas": {
+        "title": "Gestão de Substâncias Controladas (Indústria Farmacêutica)",
+        "summary": "Cockpit Fiori para controlar substâncias sujeitas à Polícia Federal e à Polícia Civil, do cadastro do responsável técnico ao livro de movimentações.",
         "technicalDeepDive": [
-          "SAPUI5 Freestyle consumindo OData do SAP ECC e do S/4HANA para frota, motoristas e veículos",
-          "Dados no SAP HANA Cloud via SAP BTP, orquestrando o front-end Fiori e o back-end SAP",
-          "Consulta ao Detran para validar o status dos veículos, com tratamento de erro por chamada"
+          "Cockpit de Materiais Controlados com cadastro do responsável técnico (CRF/CRQ) gravado no mestre da planta",
+          "CDS Views e RAP para movimentações, matriz de controle e parceiro regulatório (BP)",
+          "Relatório de movimentação com conversão de unidades por densidade (KG e L) e vínculo com a nota fiscal",
+          "Livro de controle e job de processamento das movimentações"
         ],
         "businessImpact": [
-          "Status da frota em um só lugar, sem conferir planilha por planilha",
-          "Menos retrabalho para conciliar dados operacionais com o status oficial do Detran"
+          "Cada movimentação de substância controlada rastreada até o documento fiscal",
+          "Dados prontos para as obrigações junto à Polícia Federal e à Polícia Civil"
+        ]
+      },
+      "residuos-mid-vale": {
+        "title": "Gestão de Resíduos e MIDs na Conversão S/4HANA (Vale)",
+        "summary": "Relatórios, cargas em massa e confirmações para o controle de MIDs e de resíduos no novo S/4HANA.",
+        "technicalDeepDive": [
+          "Relatório de MIDs (ZWAREH004) com filtros e testes por cenário",
+          "Carga em massa por planilha dos MIDs de ativo, MRO e outros inservíveis, com conclusão e cancelamento em massa",
+          "Confirmação em massa de MTR (Manifesto de Transporte de Resíduos)",
+          "Atualização do status de homologação no EHS e relatório de logs por funcionalidade"
+        ],
+        "businessImpact": [
+          "Operações feitas item a item passaram a rodar em massa por planilha",
+          "Histórico de cada funcionalidade disponível para auditoria"
+        ]
+      },
+      "vendavo-braskem": {
+        "title": "Integração SAP ↔ Vendavo (Braskem)",
+        "summary": "Apps SAPUI5 Freestyle no SAP BTP para o projeto greenfield de pricing com Vendavo, fiéis ao protótipo do Figma.",
+        "technicalDeepDive": [
+          "SAPUI5 Freestyle construído pixel a pixel a partir do Figma",
+          "Consumo do SAP Integration Suite (iFlows) e do ECC por Destinations e Cloud Connector",
+          "Build e deploy no Cloud Foundry pelo SAP Business Application Studio",
+          "Publicação dos apps no SAP Build Work Zone"
+        ],
+        "businessImpact": [
+          "Interface igual ao protótipo aprovado pelo negócio",
+          "Extensão side-by-side, sem tocar no standard do ECC"
+        ]
+      },
+      "icms-fecp-thomson": {
+        "title": "Apuração de ICMS e FECP (Thomson Reuters)",
+        "summary": "Correções e melhorias na apuração de ICMS e FECP do Tax One for SAP, para clientes de telecom como a Vivo.",
+        "technicalDeepDive": [
+          "Calculation views e table functions no SAP HANA para o detalhamento de notas",
+          "Ajustes automáticos de FECP conferidos contra o resumo da apuração",
+          "Apps SAPUI5 em JavaScript no SAP Cloud Platform (Neo)"
+        ],
+        "businessImpact": [
+          "Notas selecionadas batendo com o valor do ajuste da apuração",
+          "Compliance fiscal em alto volume de documentos"
+        ]
+      },
+      "appgraos-brf": {
+        "title": "AppGrãos (BRF)",
+        "summary": "App SAPUI5 para comprar commodities na web, no celular e offline no talhão, sobre uma base SAP com milhões de registros.",
+        "technicalDeepDive": [
+          "SAPUI5 em HAT com store offline e sincronização ao reconectar",
+          "OData sobre base SAP com milhões de registros e validação transacional",
+          "Cálculo de frete e validação de contrato funcionando offline"
+        ],
+        "businessImpact": [
+          "Um único app para web, celular e campo sem sinal",
+          "Compra fechada no talhão, sem voltar ao escritório"
+        ]
+      },
+      "manutencao-kpi-mobile": {
+        "title": "KPIs e App Mobile de Manutenção (Indústria Farmacêutica)",
+        "summary": "Apps Fiori de indicadores de manutenção e app mobile de ordens, com filtros por centro, área, localização e equipamento.",
+        "technicalDeepDive": [
+          "Apps de tempos disponíveis, indicadores, métricas e peso, com cálculo de causas",
+          "App mobile de ordens com apontamento, catálogo de resultados e causa de desvio",
+          "CDS Views e OData sobre ordens e notas de manutenção (PM)",
+          "Ajustes de filtros e textos a partir dos testes integrados (SIT)"
+        ],
+        "businessImpact": [
+          "Indicadores de manutenção consultados direto no Fiori",
+          "Apontamento de ordens pelo celular, no próprio equipamento"
         ]
       },
       "integracao-ecommerce-domvs": {
@@ -312,6 +381,19 @@
         "businessImpact": [
           "Conciliação financeira automatizada entre SAP e e-commerce",
           "Vendas duplicadas barradas antes de chegar ao financeiro"
+        ]
+      },
+      "cockpit-veiculos": {
+        "title": "Cockpit de Gerenciamento de Veículos (ACCÇÃO)",
+        "summary": "Cockpit SAPUI5 com o status da frota quase em tempo real, validando os veículos direto no Detran.",
+        "technicalDeepDive": [
+          "SAPUI5 Freestyle consumindo OData do SAP ECC e do S/4HANA para frota, motoristas e veículos",
+          "Dados no SAP HANA Cloud via SAP BTP, orquestrando o front-end Fiori e o back-end SAP",
+          "Consulta ao Detran para validar o status dos veículos, com tratamento de erro por chamada"
+        ],
+        "businessImpact": [
+          "Status da frota em um só lugar, sem conferir planilha por planilha",
+          "Menos retrabalho para conciliar dados operacionais com o status oficial do Detran"
         ]
       },
       "sipal-otimizacao-agricola": {
@@ -353,19 +435,6 @@
         "businessImpact": [
           "Cada correção rastreada do incidente ao transporte em produção",
           "Bipagem separada da verificação de saldo, com menos regressão no processo"
-        ]
-      },
-      "appgraos-brf": {
-        "title": "AppGrãos (BRF)",
-        "summary": "App SAPUI5 para comprar commodities na web, no celular e offline no talhão, sobre uma base SAP com milhões de registros.",
-        "technicalDeepDive": [
-          "SAPUI5 em HAT com store offline e sincronização ao reconectar",
-          "OData sobre base SAP com milhões de registros e validação transacional",
-          "Cálculo de frete e validação de contrato funcionando offline"
-        ],
-        "businessImpact": [
-          "Um único app para web, celular e campo sem sinal",
-          "Compra fechada no talhão, sem voltar ao escritório"
         ]
       },
       "leiloes-agrobold": {

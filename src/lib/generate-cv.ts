@@ -128,6 +128,9 @@ function renderReferencesSectionHTML(data: CVData, strings: { references: string
         </section>`;
 }
 
+/** Projetos no CV: so' os principais (a lista ja' vem ordenada por relevancia em portfolio.ts). */
+const CV_PROJECTS = 6;
+
 export function generateCVHTML(data: CVData): string {
   const topSkills = data.skillGroups.flatMap((g) => g.items).slice(0, 8);
   const credGroups = groupCredentials(data.credentialsSections, data.locale);
@@ -363,6 +366,10 @@ export function generateCVHTML(data: CVData): string {
     .subtopic { margin-top: 8px; padding-top: 8px; border-top: 1px dashed rgba(148, 163, 184, 0.5); }
     .subtopic-title { font-size: 10.5px; font-weight: 700; color: var(--ink); margin: 0 0 6px; }
 
+    .project-line { font-size: 11.5px; color: var(--text); line-height: 1.45; }
+    .project-line + .project-line { margin-top: 7px; }
+    .project-line .project-title { font-size: 11.5px; }
+    .project-stack { display: block; font-size: 10px; font-weight: 600; color: var(--brand-ink); margin-top: 1px; }
     .project-title { font-size: 12px; font-weight: 700; color: var(--ink); }
     .project-summary { font-size: 11.5px; color: var(--text); margin-top: 3px; }
     .stack { margin-top: 6px; display: flex; flex-wrap: wrap; gap: 5px; max-width: 100%; overflow: hidden; }
@@ -495,6 +502,17 @@ export function generateCVHTML(data: CVData): string {
               </ul>
             </div>
           `).join("")}
+        </section>
+
+        <section class="content-section">
+          <h2 class="section-title">${data.projectsTitle}</h2>
+          <div class="item">
+            ${data.projectsSections.slice(0, CV_PROJECTS).map((proj) => `
+            <div class="project-line">
+              <span class="project-title">${proj.title}.</span> ${proj.summary}
+              <span class="project-stack">${proj.stack.join(" · ")}</span>
+            </div>`).join("")}
+          </div>
         </section>
 
         ${renderReferencesSectionHTML(data, strings)}
@@ -901,7 +919,15 @@ export async function generateCVDocx(data: CVData): Promise<Blob> {
     children.push(new Paragraph({ text: "" }));
   }
 
-  // Em SAP a certificacao e' criterio de triagem: logo depois da experiencia.
+  children.push(docxP(strings.projects, HeadingLevel.HEADING_1));
+  for (const proj of data.projectsSections.slice(0, CV_PROJECTS)) {
+    children.push(docxP(proj.title, HeadingLevel.HEADING_2));
+    children.push(docxP(proj.summary));
+    children.push(docxP(`${strings.stack}: ${proj.stack.join(", ")}`));
+  }
+  children.push(new Paragraph({ text: "" }));
+
+  // Em SAP a certificacao e' criterio de triagem: logo depois da experiencia e dos projetos.
   if (otherCredentials.length) {
     children.push(docxP(strings.certifications, HeadingLevel.HEADING_1));
     otherCredentials.forEach(renderCredential);

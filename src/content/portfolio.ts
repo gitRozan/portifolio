@@ -77,44 +77,33 @@ export const experiences: Experience[] = [
   {
     id: "vale",
     company: "Vale",
-    startYM: "2026-09",
-  },
-  {
-    id: "domvs",
-    company: "DOMVS IT",
-    startYM: "2026-03",
+    startYM: "2024-08",
   },
   {
     id: "ey",
     company: "EY (Ernst & Young)",
     logoUrl: "/assets/logos/ey.svg",
-    startYM: "2025-02",
+    startYM: "2023-02",
   },
   {
     id: "braskem",
     company: "Braskem",
-    startYM: "2024-05",
+    startYM: "2022-03",
   },
   {
     id: "spro",
     company: "SPRO IT Solutions",
     logoUrl: "/assets/logos/spro.svg",
-    startYM: "2022-05",
+    startYM: "2025-04",
   },
   {
     id: "thomson-reuters",
     company: "Thomson Reuters",
-    startYM: "2021-09",
+    startYM: "2021-03",
   },
   {
     id: "ibm",
     company: "IBM",
-    startYM: "2021-03",
-  },
-  {
-    id: "ztg",
-    company: "ZTG Consulting",
-    logoUrl: "/assets/logos/ztg.svg",
     startYM: "2020-03",
   },
   {

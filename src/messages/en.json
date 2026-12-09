@@ -266,13 +266,13 @@
         ]
       },
       "residuos-mid-vale": {
-        "title": "Waste and MID Management in the S/4HANA Conversion (Vale)",
-        "summary": "Reports, mass uploads and confirmations to control MIDs and waste in the new S/4HANA.",
+        "title": "Brownfield ECC to S/4HANA Conversion: Remediation and Extensions (Vale)",
+        "summary": "Custom code remediation in the ECC to S/4HANA conversion and extensions in SAP EHS and SAP EWM, with ALV reports, mass uploads and OData services (SEGW and RAP).",
         "technicalDeepDive": [
-          "MID report (ZWAREH004) with filters and per-scenario tests",
-          "Spreadsheet mass upload of asset, MRO and other scrap MIDs, with mass completion and cancellation",
-          "Mass confirmation of MTR (waste transport manifests)",
-          "EHS homologation status update and per-feature log report"
+          "Remediation of Z objects flagged by ATC, replacing obsolete tables and transactions",
+          "Upgrade modification handling (SPAU/SPDD), returning to standard where possible and moving the rest to BAdIs",
+          "MID report (ZWAREH004) in ALV and spreadsheet mass uploads, with mass completion and cancellation",
+          "Mass confirmation of MTR and homologation status update in SAP EHS, with a per-feature log report"
         ],
         "businessImpact": [
           "Operations done item by item now run in bulk from a spreadsheet",

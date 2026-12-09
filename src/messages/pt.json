@@ -266,13 +266,13 @@
         ]
       },
       "residuos-mid-vale": {
-        "title": "Gestão de Resíduos e MIDs na Conversão S/4HANA (Vale)",
-        "summary": "Relatórios, cargas em massa e confirmações para o controle de MIDs e de resíduos no novo S/4HANA.",
+        "title": "Conversão brownfield ECC para S/4HANA: remediação e extensões (Vale)",
+        "summary": "Remediação de código customizado na conversão de ECC para S/4HANA e extensões em SAP EHS e SAP EWM, com relatórios ALV, cargas em massa e serviços OData (SEGW e RAP).",
         "technicalDeepDive": [
-          "Relatório de MIDs (ZWAREH004) com filtros e testes por cenário",
-          "Carga em massa por planilha dos MIDs de ativo, MRO e outros inservíveis, com conclusão e cancelamento em massa",
-          "Confirmação em massa de MTR (Manifesto de Transporte de Resíduos)",
-          "Atualização do status de homologação no EHS e relatório de logs por funcionalidade"
+          "Remediação de objetos Z apontados pelo ATC, com substituição de tabelas e transações obsoletas",
+          "Tratamento de modificações no upgrade (SPAU/SPDD), devolvendo ao standard o que for possível e movendo o restante para BAdIs",
+          "Relatório de MIDs (ZWAREH004) em ALV e cargas em massa por planilha, com conclusão e cancelamento em massa",
+          "Confirmação em massa de MTR e atualização do status de homologação no SAP EHS, com relatório de logs por funcionalidade"
         ],
         "businessImpact": [
           "Operações feitas item a item passaram a rodar em massa por planilha",

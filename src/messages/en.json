@@ -24,7 +24,7 @@
     "cvFormatWord": "DOCX Version"
   },
   "about": {
-    "kicker": "SPRO · SAP Certified Fiori Application Developer · SAP Certified ABAP Cloud",
+    "kicker": "Vale · SAP Certified Fiori Application Developer · SAP Certified ABAP Cloud",
     "headline": "I take ECC to S/4HANA with ABAP, Fiori and SAP BTP, from GAP to go-live.",
     "body": "I work on both sides of the SAP migration: I maintain and evolve the ECC that runs operations today and take that legacy to S/4HANA, through brownfield conversion, greenfield implementation or support (AMS).\n\nIn classic ABAP, I work with BAdIs, User Exits and Enhancement Points, ALV reports, SmartForms and Adobe Forms, and interfaces via BAPI, RFC and IDoc. In modern ABAP, I build with ABAP Cloud, RAP and CDS Views, exposing OData services (SEGW and RAP) to Fiori/SAPUI5 apps, Freestyle and Fiori Elements.\n\nOn brownfield projects, I adapt custom code to S/4HANA: remediating Z objects flagged by ATC, adjusting to data model simplifications and replacing old transactions with Fiori apps. On greenfield, I deliver GAPs from Technical Specification to go-live, through technical unit tests and integration testing. In support, I run root-cause analysis in production and fix through controlled DEV, QAS and PRD transports.\n\nOn SAP BTP, I build side-by-side extensions with CAP, Integration Suite, Destinations and Cloud Connector, publish apps on SAP Build Work Zone and have delivered SAPUI5 screens matching Figma prototypes. I follow Clean Core because well-isolated extensions make the next upgrade cheaper for the client.\n\nI have worked on projects in mining, petrochemicals, pharmaceuticals, retail, telecom and agribusiness.",
     "locationLabel": "Base",
@@ -92,8 +92,8 @@
     "experience": {
       "vale": {
         "role": "Senior SAP ABAP Fiori Developer (Brownfield Conversion)",
-        "start": "Aug 2024",
-        "end": "Mar 2025",
+        "start": "Sep 2026",
+        "end": "Present",
         "highlights": [
           "Adapt ECC custom code to S/4HANA in the brownfield conversion, remediating Z objects flagged by ATC and adjusting to data model simplifications.",
           "Build the waste and MID solutions of the new S/4HANA: MID report, spreadsheet mass uploads (asset, MRO and scrap) and mass confirmation of MTR waste manifests.",
@@ -115,7 +115,7 @@
       "ey": {
         "role": "Senior SAP ABAP Fiori Developer (S/4HANA Greenfield)",
         "start": "Feb 2023",
-        "end": "Jul 2024",
+        "end": "Mar 2025",
         "highlights": [
           "Delivered GAPs on a greenfield S/4HANA project in the pharmaceutical industry, from Technical Specification to go-live, with RAP, CDS Views and Fiori.",
           "On SAP BTP, built the Controlled Materials Cockpit: technical lead registration (CRF/CRQ), regulatory business partner and a movement ledger with density-based conversion, for Federal and Civil Police reporting.",
@@ -145,7 +145,7 @@
       "spro": {
         "role": "SAP Full Stack Consultant (Fiori/ABAP/BTP/RAP)",
         "start": "Apr 2025",
-        "end": "Present",
+        "end": "Aug 2026",
         "highlights": [
           "Built and supported Fiori/RAP apps for SIPAL, BRF and SSA, with CDS Views, OData (RAP and SEGW) and controlled DEV, QAS and PRD transports.",
           "Created an offline hybrid SAPUI5 app (BRF AppGrãos) for commodity purchasing in the field, syncing with an SAP database holding millions of records.",

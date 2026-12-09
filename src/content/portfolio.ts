@@ -77,7 +77,7 @@ export const experiences: Experience[] = [
   {
     id: "vale",
     company: "Vale",
-    startYM: "2024-08",
+    startYM: "2026-09",
   },
   {
     id: "ey",

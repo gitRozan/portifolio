@@ -96,7 +96,7 @@
         "end": "Present",
         "highlights": [
           "Adapt ECC custom code to S/4HANA in the brownfield conversion, remediating Z objects flagged by ATC and adjusting to data model simplifications.",
-          "Build the waste and MID solutions of the new S/4HANA: MID report, spreadsheet mass uploads (asset, MRO and scrap) and mass confirmation of MTR waste manifests.",
+          "I develop extensions in SAP EHS and SAP EWM: MID report (ZWAREH004) in ALV, spreadsheet mass uploads and mass confirmation of MTR.",
           "Replace old transactions with Fiori apps and OData services (SEGW and RAP), such as the Unrealized Profit app, and take part in specification by proposing flow improvements."
         ],
         "subtopics": [

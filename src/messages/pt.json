@@ -96,7 +96,7 @@
         "end": "Presente",
         "highlights": [
           "Adequo o código customizado do ECC ao S/4HANA na conversão brownfield, remediando objetos Z apontados pelo ATC e ajustando às simplificações do modelo de dados.",
-          "Desenvolvo as soluções de resíduos e MIDs do novo S/4HANA: relatório de MIDs, cargas em massa por planilha (ativo, MRO e inservíveis) e confirmação em massa de MTR.",
+          "Desenvolvo extensões em SAP EHS e SAP EWM: relatório de MIDs (ZWAREH004) em ALV, cargas em massa por planilha e confirmação em massa de MTR.",
           "Troco transações antigas por apps Fiori e serviços OData (SEGW e RAP), como o app de Lucro Não Realizado, e participo da especificação propondo melhorias de fluxo."
         ],
         "subtopics": [

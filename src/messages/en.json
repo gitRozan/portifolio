@@ -20,8 +20,9 @@
     "role": "Senior SAP Full Stack Consultant | ABAP Cloud, RAP, Fiori/SAPUI5, SAP BTP | S/4HANA and ECC | Clean Core | 2x SAP Certified | Greenfield, Brownfield and AMS Projects",
     "ctaContact": "Contact Me",
     "ctaDownload": "Download CV",
-    "cvFormatPdf": "PDF Version",
-    "cvFormatWord": "DOCX Version"
+    "cvFormatWord": "DOCX Version",
+    "cvFormatPdfSimple": "Simple PDF (ATS)",
+    "cvFormatPdfFull": "Full PDF"
   },
   "about": {
     "kicker": "Vale · SAP Certified Fiori Application Developer · SAP Certified ABAP Cloud",
@@ -96,7 +97,7 @@
         "end": "Present",
         "highlights": [
           "Adapt ECC custom code to S/4HANA in the brownfield conversion, remediating Z objects flagged by ATC and adjusting to data model simplifications.",
-          "I develop extensions in SAP EHS and SAP EWM: MID report (ZWAREH004) in ALV, spreadsheet mass uploads and mass confirmation of MTR.",
+          "Develop extensions in SAP EHS and SAP EWM: MID report (ZWAREH004) in ALV, spreadsheet mass uploads and mass confirmation of MTR.",
           "Replace old transactions with Fiori apps and OData services (SEGW and RAP), such as the Unrealized Profit app, and take part in specification by proposing flow improvements."
         ],
         "subtopics": [

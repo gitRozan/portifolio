@@ -21,7 +21,8 @@
     "ctaContact": "Fale comigo",
     "ctaDownload": "Baixar CV",
     "cvFormatWord": "Versão DOCX",
-    "cvFormatPdf": "Versão PDF"
+    "cvFormatPdfSimple": "Versão PDF simples (ATS)",
+    "cvFormatPdfFull": "Versão PDF completa"
   },
   "about": {
     "kicker": "Vale · SAP Certified Fiori Application Developer · SAP Certified ABAP Cloud",

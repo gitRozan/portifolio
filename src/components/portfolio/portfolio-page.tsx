@@ -17,13 +17,9 @@ import { ProjectCard } from "@/components/portfolio/project-card";
 import { AboutSection } from "@/components/portfolio/about-section";
 import { CredentialsSection } from "@/components/portfolio/credentials-section";
 import { ContactFab } from "@/components/portfolio/contact-fab";
-import {
-  generateCVHTML,
-  generateCVDocx,
-  downloadPDF,
-  getAssetAsDataUrl,
-  type CVData,
-} from "@/lib/generate-cv";
+import { generateCVDocx, getAssetAsDataUrl, type CVData } from "@/lib/generate-cv";
+import { downloadCompletePDF, downloadSimplePDF } from "@/lib/cv-pdf";
+import { buildCvDoc } from "@/components/portfolio/build-cv-doc";
 import { computeDuration } from "@/lib/duration";
 import { formatYM } from "@/lib/format-ym";
 
@@ -197,15 +193,26 @@ export function PortfolioPage() {
   };
 
   // ATS-safe: sem "&", sem espacos, sem acentos, sem data (nome nao envelhece).
-  const cvFileName = (ext: string) =>
+  const cvFileName = (ext: string, variant = "") =>
     locale === "pt"
-      ? `Nicolas_Belchior_Consultor_SAP_Full_Stack_Senior.${ext}`
-      : `Nicolas_Belchior_Senior_SAP_Full_Stack_Consultant.${ext}`;
+      ? `Nicolas_Belchior_Consultor_SAP_Full_Stack_Senior${variant}.${ext}`
+      : `Nicolas_Belchior_Senior_SAP_Full_Stack_Consultant${variant}.${ext}`;
 
-  const handleDownloadCV = async () => {
-    const cvData = await getCvData();
-    const html = generateCVHTML(cvData);
-    await downloadPDF(html, cvFileName("pdf"));
+  const getCvDoc = async () => {
+    const photoDataUrl = await getAssetAsDataUrl("/assets/profile.jpg");
+    const badges: Record<string, string | undefined> = {};
+    for (const cred of credentials) {
+      if (cred.badgeImageUrl) badges[cred.id] = (await getAssetAsDataUrl(cred.badgeImageUrl)) ?? undefined;
+    }
+    return buildCvDoc(t, locale, { photoDataUrl: photoDataUrl ?? undefined, badges });
+  };
+
+  const handleDownloadSimplePdf = async () => {
+    await downloadSimplePDF(await getCvDoc(), cvFileName("pdf"));
+  };
+
+  const handleDownloadCompletePdf = async () => {
+    await downloadCompletePDF(await getCvDoc(), cvFileName("pdf", locale === "pt" ? "_Completo" : "_Full"));
   };
 
   const handleDownloadDocx = async () => {
@@ -269,7 +276,7 @@ export function PortfolioPage() {
                   <ChevronDown className={cn("h-4 w-4 shrink-0", cvDropdownOpen && "rotate-180")} />
                 </Button>
                 {cvDropdownOpen ? (
-                  <div className="absolute left-0 top-full z-50 mt-1 min-w-[10rem] rounded-md border border-slate-200/70 bg-white py-1 shadow-xl dark:border-slate-700 dark:bg-slate-900">
+                  <div className="absolute left-0 top-full z-50 mt-1 min-w-[12rem] rounded-md border border-slate-200/70 bg-white py-1 shadow-xl dark:border-slate-700 dark:bg-slate-900">
                     <button
                       type="button"
                       className="flex w-full cursor-pointer items-center gap-2 px-3 py-2 text-left text-sm font-medium text-fg hover:bg-slate-100 dark:hover:bg-slate-800"
@@ -284,11 +291,21 @@ export function PortfolioPage() {
                       type="button"
                       className="flex w-full cursor-pointer items-center gap-2 px-3 py-2 text-left text-sm font-medium text-fg hover:bg-slate-100 dark:hover:bg-slate-800"
                       onClick={() => {
-                        handleDownloadCV();
+                        handleDownloadSimplePdf();
                         setCvDropdownOpen(false);
                       }}
                     >
-                      {t("hero.cvFormatPdf")}
+                      {t("hero.cvFormatPdfSimple")}
+                    </button>
+                    <button
+                      type="button"
+                      className="flex w-full cursor-pointer items-center gap-2 px-3 py-2 text-left text-sm font-medium text-fg hover:bg-slate-100 dark:hover:bg-slate-800"
+                      onClick={() => {
+                        handleDownloadCompletePdf();
+                        setCvDropdownOpen(false);
+                      }}
+                    >
+                      {t("hero.cvFormatPdfFull")}
                     </button>
                   </div>
                 ) : null}
@@ -371,12 +388,23 @@ export function PortfolioPage() {
                     variant="secondary"
                     className="cursor-pointer gap-2 justify-start"
                     onClick={() => {
-                      handleDownloadCV();
+                      handleDownloadSimplePdf();
                       setMobileMenuOpen(false);
                     }}
                   >
                     <Download className="h-4 w-4 shrink-0" />
-                    {t("hero.cvFormatPdf")}
+                    {t("hero.cvFormatPdfSimple")}
+                  </Button>
+                  <Button
+                    variant="secondary"
+                    className="cursor-pointer gap-2 justify-start"
+                    onClick={() => {
+                      handleDownloadCompletePdf();
+                      setMobileMenuOpen(false);
+                    }}
+                  >
+                    <Download className="h-4 w-4 shrink-0" />
+                    {t("hero.cvFormatPdfFull")}
                   </Button>
 
                   <a href="#contact">
@@ -544,7 +572,7 @@ export function PortfolioPage() {
         </div>
       </main>
 
-      <ContactFab onDownloadCV={handleDownloadCV} />
+      <ContactFab onDownloadCV={handleDownloadCompletePdf} />
 
       <Modal
         open={selected !== null}

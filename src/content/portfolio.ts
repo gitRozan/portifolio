@@ -4,6 +4,8 @@ export type Project = {
   id: string;
   category: ProjectCategory;
   stack: string[];
+  /** Experiencia a que o projeto pertence: so' os que tem experiencia visivel entram no CV. */
+  experienceId?: string;
 };
 
 export type Experience = {
@@ -11,6 +13,8 @@ export type Experience = {
   company: string;
   logoUrl?: string;
   startYM: string;
+  /** Como o CV mostra a empresa: nome do cliente e, abaixo, a consultoria. */
+  cv?: { name: string; subtitle?: string };
 };
 
 export type CredentialKind = "higherEducation" | "course" | "certification" | "badge";
@@ -78,17 +82,20 @@ export const experiences: Experience[] = [
     id: "vale",
     company: "Vale",
     startYM: "2026-09",
+    cv: { name: "Vale", subtitle: "K2" },
   },
   {
     id: "ey",
     company: "EY (Ernst & Young)",
     logoUrl: "/assets/logos/ey.svg",
     startYM: "2023-02",
+    cv: { name: "Aché", subtitle: "EY" },
   },
   {
     id: "braskem",
     company: "Braskem",
     startYM: "2022-03",
+    cv: { name: "Braskem", subtitle: "Evox" },
   },
   {
     id: "spro",
@@ -100,11 +107,13 @@ export const experiences: Experience[] = [
     id: "thomson-reuters",
     company: "Thomson Reuters",
     startYM: "2021-03",
+    cv: { name: "Thomson Reuters", subtitle: "Evertec" },
   },
   {
     id: "ibm",
     company: "IBM",
     startYM: "2020-03",
+    cv: { name: "Americanas", subtitle: "IBM" },
   },
   {
     id: "agrobold",
@@ -133,31 +142,37 @@ export const projects: Project[] = [
   {
     id: "substancias-controladas",
     category: "sap",
+    experienceId: "ey",
     stack: ["RAP", "CDS Views", "SAP Fiori", "SAP BTP", "SAP QM"],
   },
   {
     id: "residuos-mid-vale",
     category: "sap",
+    experienceId: "vale",
     stack: ["ABAP", "ALV", "ATC", "SPAU/SPDD", "SAP EHS", "SAP EWM", "SAP Fiori"],
   },
   {
     id: "vendavo-braskem",
     category: "sap",
+    experienceId: "braskem",
     stack: ["SAPUI5 Freestyle", "SAP BTP", "Integration Suite", "SAP Build Work Zone"],
   },
   {
     id: "icms-fecp-thomson",
     category: "sap",
+    experienceId: "thomson-reuters",
     stack: ["SAP HANA", "SAPUI5", "JavaScript", "SAP Neo"],
   },
   {
     id: "appgraos-brf",
     category: "sap",
+    experienceId: "spro",
     stack: ["Hybrid App (HAT)", "SAPUI5", "Offline"],
   },
   {
     id: "manutencao-kpi-mobile",
     category: "sap",
+    experienceId: "ey",
     stack: ["SAPUI5", "CDS Views", "OData", "SAP PM"],
   },
   {
@@ -173,21 +188,25 @@ export const projects: Project[] = [
   {
     id: "sipal-otimizacao-agricola",
     category: "sap",
+    experienceId: "spro",
     stack: ["Fiori", "ABAP", "RAP", "CDS Views"],
   },
   {
     id: "imcopa-cte-frete",
     category: "sap",
+    experienceId: "spro",
     stack: ["ABAP", "SAP GRC", "CT-e", "ICMS"],
   },
   {
     id: "ssa-sustentacao-multimodulo",
     category: "sap",
+    experienceId: "spro",
     stack: ["ABAP OO", "SAP EWM", "CO-PA", "SAP Asset Manager"],
   },
   {
     id: "leiloes-agrobold",
     category: "web",
+    experienceId: "agrobold",
     stack: ["Vue.js", "PHP", "WebSocket"],
   },
   {

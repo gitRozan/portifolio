@@ -157,7 +157,7 @@ export const projects: Project[] = [
     id: "residuos-mid-vale",
     category: "sap",
     experienceId: "vale",
-    stack: ["ABAP", "RAP", "CDS Views", "ALV", "SAP EHS", "SAP Fiori"],
+    stack: ["ABAP", "RAP", "CDS Views", "ALV", "OData", "SAP Fiori"],
   },
   {
     id: "vendavo-braskem",

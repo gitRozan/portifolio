@@ -96,7 +96,7 @@
         "start": "Sep 2026",
         "end": "Present",
         "highlights": [
-          "Work on Vale's S/4HANA program, on the waste management front (SAP EHS Waste Management) and on finance and logistics fronts, delivering GAPs and fixing bugs.",
+          "Work on Vale's S/4HANA program as a senior ABAP and Fiori developer, delivering GAPs and fixing bugs.",
           "Develop GAPs from scratch from the functional spec (EF), with Fiori apps on RAP and CDS, OData services and ALV reports, and maintain the ones already in use.",
           "Take part in the specification with functional consultants, propose flow improvements and handle the access profiles of the custom apps."
         ],
@@ -265,11 +265,11 @@
         ]
       },
       "residuos-mid-vale": {
-        "title": "S/4HANA Program: Waste Management GAPs and Fiori Apps (Vale)",
-        "summary": "GAPs for the waste management front (SAP EHS Waste Management) of Vale's S/4HANA program, built from scratch from the EF, with Fiori apps, ALV reports and OData services on RAP.",
+        "title": "S/4HANA Program: ABAP GAPs and Fiori Apps (Vale)",
+        "summary": "GAPs built from scratch from the EF in Vale's S/4HANA program, with Fiori apps, ALV reports and OData services on RAP, plus bug fixing and maintenance.",
         "technicalDeepDive": [
           "GAP development from the EF, with RAP and CDS back end and Fiori apps",
-          "ALV reports and spreadsheet mass uploads",
+          "ALV reports and OData services",
           "Bug fixing and maintenance of GAPs already delivered",
           "Access profiles of the custom apps"
         ],

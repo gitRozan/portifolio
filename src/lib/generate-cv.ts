@@ -34,6 +34,7 @@ export type CVData = {
     company: string;
     role: string;
     period: string;
+    tag?: string;
     highlights: string[];
     subtopics?: Array<{
       title: string;
@@ -178,7 +179,7 @@ export async function generateCVDocx(data: CVData): Promise<Blob> {
 
   for (const exp of data.experienceSections) {
     children.push(docxP(`${exp.role} — ${exp.company}`, HeadingLevel.HEADING_2));
-    children.push(docxP(exp.period));
+    children.push(docxP(exp.tag ? `${exp.period} | ${exp.tag}` : exp.period));
     for (const h of exp.highlights) {
       children.push(new Paragraph({ text: h, bullet: { level: 0 } }));
     }

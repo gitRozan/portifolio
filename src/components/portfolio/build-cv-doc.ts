@@ -78,6 +78,7 @@ export function buildCvDoc(t: Translate, locale: Locale, assets: Assets): CVDoc 
       subtitle: exp.cv?.subtitle,
       role: t(`content.experience.${exp.id}.role`),
       period: periodOf(exp.id),
+      tag: exp.pj ? "PJ" : undefined,
       bullets: toStringArray(t.raw(`content.experience.${exp.id}.highlights`)),
     })),
     projects: cvProjects,

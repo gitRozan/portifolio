@@ -92,23 +92,21 @@
   "content": {
     "experience": {
       "vale": {
-        "role": "Desenvolvedor SAP ABAP Fiori Sênior (Conversão Brownfield)",
+        "role": "Desenvolvedor SAP ABAP Fiori Sênior (S/4HANA)",
         "start": "Set 2026",
         "end": "Presente",
         "highlights": [
-          "Adequo o código customizado do ECC ao S/4HANA na conversão brownfield, remediando objetos Z apontados pelo ATC e ajustando às simplificações do modelo de dados.",
-          "Desenvolvo extensões em SAP EHS e SAP EWM: relatório de MIDs (ZWAREH004) em ALV, cargas em massa por planilha e confirmação em massa de MTR.",
-          "Troco transações antigas por apps Fiori e serviços OData (SEGW e RAP), como o app de Lucro Não Realizado, e participo da especificação propondo melhorias de fluxo."
+          "Desenvolvo no programa S/4HANA da Vale a frente de gestão de resíduos (SAP EHS Waste Management), com apps Fiori Elements em RAP e CDS para os manifestos internos de descarte (MID) e de transporte (MTR).",
+          "Entrego relatórios de MIDs (ZWAREH004) e de empresas homologadas em ALV, cargas em massa por planilha e a confirmação em massa de MTR.",
+          "Construo apps Fiori com serviços OData (RAP), como o de Lucro Não Realizado no Group Reporting e o simulador de custo de frete no SAP TM, e participo da especificação propondo melhorias de fluxo."
         ],
         "subtopics": [
           {
-            "title": "Ambiental (EHS), logística e modificações na conversão",
+            "title": "Resíduos (EHS), licenças e acessos",
             "items": [
               "No SAP EHS Environment Management, desenvolvi o programa de atualização do status de homologação e o relatório de logs por funcionalidade do app My Permits.",
-              "Proponho os perfis de acesso dos apps customizados de TM e Waste.",
-              "Adapto desenvolvimentos de SAP EWM ao S/4HANA, mantendo as integrações logísticas funcionando depois da conversão.",
-              "Ajusto os desenvolvimentos de manutenção (MRO) e trato modificações no upgrade (SPAU/SPDD), devolvendo ao standard o que for possível e levando o restante para BAdIs.",
-              "Reescrevo relatórios críticos com CDS Views e Open SQL depois de medir o gargalo no ST05 e no SAT."
+              "Atuo nos MIDs de descarte de MRO e de inservíveis, no app Manage Waste Transfer Requests e na carga em massa dos MIDs.",
+              "Proponho os perfis de acesso dos apps customizados de TM e Waste."
             ]
           }
         ]
@@ -267,13 +265,13 @@
         ]
       },
       "residuos-mid-vale": {
-        "title": "Conversão brownfield ECC para S/4HANA: remediação e extensões (Vale)",
-        "summary": "Remediação de código customizado na conversão de ECC para S/4HANA e extensões em SAP EHS e SAP EWM, com relatórios ALV, cargas em massa e serviços OData (SEGW e RAP).",
+        "title": "Programa S/4HANA: gestão de resíduos, relatórios e apps Fiori (Vale)",
+        "summary": "Apps e relatórios da frente de gestão de resíduos (SAP EHS Waste Management) no programa S/4HANA da Vale, com relatórios ALV, cargas em massa e serviços OData em RAP.",
         "technicalDeepDive": [
-          "Remediação de objetos Z apontados pelo ATC, com substituição de tabelas e transações obsoletas",
-          "Tratamento de modificações no upgrade (SPAU/SPDD), devolvendo ao standard o que for possível e movendo o restante para BAdIs",
-          "Relatório de MIDs (ZWAREH004) em ALV e cargas em massa por planilha, com conclusão e cancelamento em massa",
-          "Confirmação em massa de MTR e atualização do status de homologação no SAP EHS, com relatório de logs por funcionalidade"
+          "Apps Fiori Elements com back-end RAP e CDS para os MIDs de descarte e o Manage Waste Transfer Requests",
+          "Relatório de MIDs (ZWAREH004) em ALV e cargas em massa por planilha, com conclusão e rejeição em massa",
+          "Confirmação em massa de MTR e atualização do status de homologação no SAP EHS, com relatório de logs por funcionalidade",
+          "App de Lucro Não Realizado no Group Reporting e simulador de custo de frete no SAP TM"
         ],
         "businessImpact": [
           "Operações feitas item a item passaram a rodar em massa por planilha",

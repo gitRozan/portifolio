@@ -92,23 +92,21 @@
   "content": {
     "experience": {
       "vale": {
-        "role": "Senior SAP ABAP Fiori Developer (Brownfield Conversion)",
+        "role": "Senior SAP ABAP Fiori Developer (S/4HANA)",
         "start": "Sep 2026",
         "end": "Present",
         "highlights": [
-          "Adapt ECC custom code to S/4HANA in the brownfield conversion, remediating Z objects flagged by ATC and adjusting to data model simplifications.",
-          "Develop extensions in SAP EHS and SAP EWM: MID report (ZWAREH004) in ALV, spreadsheet mass uploads and mass confirmation of MTR.",
-          "Replace old transactions with Fiori apps and OData services (SEGW and RAP), such as the Unrealized Profit app, and take part in specification by proposing flow improvements."
+          "Develop the waste management front (SAP EHS Waste Management) of Vale's S/4HANA program, with Fiori Elements apps on RAP and CDS for internal disposal manifests (MID) and transport manifests (MTR).",
+          "Deliver MID and approved-companies reports in ALV, spreadsheet mass uploads and the mass confirmation of MTR.",
+          "Build Fiori apps with OData services (RAP), such as the Unrealized Profit app in Group Reporting and the freight cost simulator in SAP TM, and take part in the specification by proposing flow improvements."
         ],
         "subtopics": [
           {
-            "title": "Environmental (EHS), logistics and modifications in the conversion",
+            "title": "Waste (EHS), permits and access",
             "items": [
               "In SAP EHS Environment Management, built the homologation status update program and the per-feature log report of the My Permits app.",
-              "Propose access profiles for the custom TM and Waste apps.",
-              "Adapt SAP EWM developments to S/4HANA, keeping logistics integrations running after the conversion.",
-              "Adjust maintenance (MRO) developments and handle modifications during the upgrade (SPAU/SPDD), returning to standard where possible and moving the rest to BAdIs.",
-              "Rewrite critical reports with CDS Views and Open SQL after measuring the bottleneck in ST05 and SAT."
+              "Work on the MRO and unserviceable-items disposal MIDs, the Manage Waste Transfer Requests app and the MID mass upload.",
+              "Propose the access profiles of the custom TM and Waste apps."
             ]
           }
         ]
@@ -267,17 +265,17 @@
         ]
       },
       "residuos-mid-vale": {
-        "title": "Brownfield ECC to S/4HANA Conversion: Remediation and Extensions (Vale)",
-        "summary": "Custom code remediation in the ECC to S/4HANA conversion and extensions in SAP EHS and SAP EWM, with ALV reports, mass uploads and OData services (SEGW and RAP).",
+        "title": "S/4HANA Program: Waste Management, Reports and Fiori Apps (Vale)",
+        "summary": "Apps and reports for the waste management front (SAP EHS Waste Management) of Vale's S/4HANA program, with ALV reports, mass uploads and OData services on RAP.",
         "technicalDeepDive": [
-          "Remediation of Z objects flagged by ATC, replacing obsolete tables and transactions",
-          "Upgrade modification handling (SPAU/SPDD), returning to standard where possible and moving the rest to BAdIs",
-          "MID report (ZWAREH004) in ALV and spreadsheet mass uploads, with mass completion and cancellation",
-          "Mass confirmation of MTR and homologation status update in SAP EHS, with a per-feature log report"
+          "Fiori Elements apps with RAP and CDS back end for the disposal MIDs and Manage Waste Transfer Requests",
+          "MID report (ZWAREH004) in ALV and spreadsheet mass uploads, with mass completion and rejection",
+          "Mass confirmation of MTR and homologation status update in SAP EHS, with a per-feature log report",
+          "Unrealized Profit app in Group Reporting and freight cost simulator in SAP TM"
         ],
         "businessImpact": [
-          "Operations done item by item now run in bulk from a spreadsheet",
-          "History of every feature available for audit"
+          "Item-by-item operations now run in bulk by spreadsheet",
+          "Each feature's history is available for audit"
         ]
       },
       "vendavo-braskem": {

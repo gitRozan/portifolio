@@ -96,17 +96,17 @@
         "start": "Set 2026",
         "end": "Presente",
         "highlights": [
-          "Desenvolvo no programa S/4HANA da Vale a frente de gestão de resíduos (SAP EHS Waste Management), com apps Fiori Elements em RAP e CDS para os manifestos internos de descarte (MID) e de transporte (MTR).",
-          "Entrego relatórios de MIDs (ZWAREH004) e de empresas homologadas em ALV, cargas em massa por planilha e a confirmação em massa de MTR.",
-          "Construo apps Fiori com serviços OData (RAP), como o de Lucro Não Realizado no Group Reporting e o simulador de custo de frete no SAP TM, e participo da especificação propondo melhorias de fluxo."
+          "Atuo no programa S/4HANA da Vale, na frente de gestão de resíduos (SAP EHS Waste Management) e em frentes de finanças e logística, entregando GAPs e corrigindo bugs.",
+          "Desenvolvo GAPs do zero a partir da EF, com apps Fiori sobre RAP e CDS, serviços OData e relatórios em ALV, e dou manutenção nos que já estão em uso.",
+          "Participo da especificação com os funcionais, proponho melhorias de fluxo e cuido dos perfis de acesso dos apps customizados."
         ],
         "subtopics": [
           {
-            "title": "Resíduos (EHS), licenças e acessos",
+            "title": "Entregas e manutenção",
             "items": [
-              "No SAP EHS Environment Management, desenvolvi o programa de atualização do status de homologação e o relatório de logs por funcionalidade do app My Permits.",
-              "Atuo nos MIDs de descarte de MRO e de inservíveis, no app Manage Waste Transfer Requests e na carga em massa dos MIDs.",
-              "Proponho os perfis de acesso dos apps customizados de TM e Waste."
+              "Entrego GAPs do zero a partir da especificação funcional (EF), do back-end ao app.",
+              "Corrijo bugs apontados nos testes e devolvo para reteste.",
+              "Dou manutenção em GAPs já entregues e apoio os testes com os funcionais."
             ]
           }
         ]
@@ -265,17 +265,16 @@
         ]
       },
       "residuos-mid-vale": {
-        "title": "Programa S/4HANA: gestão de resíduos, relatórios e apps Fiori (Vale)",
-        "summary": "Apps e relatórios da frente de gestão de resíduos (SAP EHS Waste Management) no programa S/4HANA da Vale, com relatórios ALV, cargas em massa e serviços OData em RAP.",
+        "title": "Programa S/4HANA: GAPs de gestão de resíduos e apps Fiori (Vale)",
+        "summary": "GAPs da frente de gestão de resíduos (SAP EHS Waste Management) no programa S/4HANA da Vale, do zero a partir da EF, com apps Fiori, relatórios ALV e serviços OData em RAP.",
         "technicalDeepDive": [
-          "Apps Fiori Elements com back-end RAP e CDS para os MIDs de descarte e o Manage Waste Transfer Requests",
-          "Relatório de MIDs (ZWAREH004) em ALV e cargas em massa por planilha, com conclusão e rejeição em massa",
-          "Confirmação em massa de MTR e atualização do status de homologação no SAP EHS, com relatório de logs por funcionalidade",
-          "App de Lucro Não Realizado no Group Reporting e simulador de custo de frete no SAP TM"
+          "Desenvolvimento de GAPs a partir da EF, com back-end RAP e CDS e apps Fiori",
+          "Relatórios em ALV e cargas em massa por planilha",
+          "Correção de bugs e manutenção de GAPs já entregues",
+          "Perfis de acesso dos apps customizados"
         ],
         "businessImpact": [
-          "Operações feitas item a item passaram a rodar em massa por planilha",
-          "Histórico de cada funcionalidade disponível para auditoria"
+          "Requisitos funcionais entregues como apps e relatórios sob medida no S/4HANA"
         ]
       },
       "vendavo-braskem": {

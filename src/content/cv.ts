@@ -64,7 +64,6 @@ export const cvSkillGroups: CVSkillGroupDef[] = [
     items: [
       { name: t("Clean Core"), level: 5 },
       { name: t("ATC e performance (ST05 e SAT)", "ATC and performance (ST05 and SAT)"), level: 5 },
-      { name: t("Conversão brownfield (SPAU e SPDD)", "Brownfield conversion (SPAU and SPDD)"), level: 3 },
     ],
   },
   {

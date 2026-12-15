@@ -13,6 +13,8 @@ export type Experience = {
   company: string;
   logoUrl?: string;
   startYM: string;
+  /** Contrato como PJ: o CV mostra a etiqueta "PJ" no fim da linha da experiencia. */
+  pj?: boolean;
   /** Como o CV mostra a empresa: nome do cliente e, abaixo, a consultoria. */
   cv?: { name: string; subtitle?: string };
 };
@@ -80,31 +82,36 @@ export function buildReferenceGroupsForCV(
 export const experiences: Experience[] = [
   {
     id: "vale",
+    pj: true,
     company: "Vale",
     startYM: "2026-09",
     cv: { name: "Vale", subtitle: "K2" },
   },
   {
     id: "ey",
+    pj: true,
     company: "EY (Ernst & Young)",
     logoUrl: "/assets/logos/ey.svg",
     startYM: "2023-02",
-    cv: { name: "Aché", subtitle: "EY" },
+    cv: { name: "EY" },
   },
   {
     id: "braskem",
+    pj: true,
     company: "Braskem",
     startYM: "2022-03",
     cv: { name: "Braskem", subtitle: "Evox" },
   },
   {
     id: "spro",
+    pj: true,
     company: "SPRO IT Solutions",
     logoUrl: "/assets/logos/spro.svg",
     startYM: "2025-04",
   },
   {
     id: "thomson-reuters",
+    pj: true,
     company: "Thomson Reuters",
     startYM: "2021-03",
     cv: { name: "Thomson Reuters", subtitle: "Evertec" },
@@ -113,10 +120,11 @@ export const experiences: Experience[] = [
     id: "ibm",
     company: "IBM",
     startYM: "2020-03",
-    cv: { name: "Americanas", subtitle: "IBM" },
+    cv: { name: "IBM" },
   },
   {
     id: "agrobold",
+    pj: true,
     company: "AgroBold Tecnologia",
     logoUrl: "/assets/logos/agrobold.svg",
     startYM: "2019-05",
@@ -149,7 +157,7 @@ export const projects: Project[] = [
     id: "residuos-mid-vale",
     category: "sap",
     experienceId: "vale",
-    stack: ["ABAP", "ALV", "ATC", "SPAU/SPDD", "SAP EHS", "SAP EWM", "SAP Fiori"],
+    stack: ["ABAP", "RAP", "CDS Views", "ALV", "SAP EHS", "SAP Fiori"],
   },
   {
     id: "vendavo-braskem",

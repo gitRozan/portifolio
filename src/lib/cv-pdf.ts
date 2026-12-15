@@ -17,7 +17,7 @@ export type CVDoc = {
   summaryTopics: string[];
   specialty: string;
   objective: string;
-  experiences: Array<{ name: string; subtitle?: string; role: string; period: string; bullets: string[] }>;
+  experiences: Array<{ name: string; subtitle?: string; role: string; period: string; tag?: string; bullets: string[] }>;
   projects: Array<{ title: string; period: string; stack: string[]; summary: string }>;
   skillGroups: Array<{ label: string; items: Array<{ name: string; level: number }> }>;
   personalSkills: string[];
@@ -134,7 +134,7 @@ export async function downloadSimplePDF(cv: CVDoc, filename: string): Promise<vo
 
   heading(L.experience);
   for (const exp of cv.experiences) {
-    const head = `${exp.name}${exp.subtitle ? ` (${exp.subtitle})` : ""} | ${exp.role} | ${exp.period}`;
+    const head = `${exp.name}${exp.subtitle ? ` (${exp.subtitle})` : ""} | ${exp.role} | ${exp.period}${exp.tag ? ` | ${exp.tag}` : ""}`;
     ensure(lineH(10) * 2 + lineH(9.5) * 2 + 2);
     y += 1.5;
     para(head, { size: 10, style: "bold", gap: 0.8 });
@@ -212,7 +212,7 @@ a { color: inherit; text-decoration: none; }
 .sdia span { position: absolute; left: 4px; top: 4px; width: 18px; height: 18px; border: 1.2px solid ${TEAL}; background: #fff; transform: rotate(45deg); }
 .sdia img { position: absolute; left: 7px; top: 7px; width: 12px; height: 12px; }
 .dot { position: absolute; left: -19px; top: 4px; width: 9px; height: 9px; border-radius: 50%; background: ${TEAL}; }
-.photo { width: 210px; height: 186px; margin: 0 auto 14px; border-radius: 16px; border: 2.5px solid ${TEAL}; background-size: cover; background-position: center 18%; }
+.photo { width: 210px; height: 186px; margin: 0 auto 14px; border-radius: 16px; border: 2.5px solid ${TEAL}; background-repeat: no-repeat; background-size: 100% auto; background-position: 50% 17%; }
 .pname { text-align: center; font-size: 16px; font-weight: 300; letter-spacing: 0.04em; text-transform: uppercase; color: #3d4a54; }
 .pname b { color: ${TEAL}; font-weight: 700; }
 .ptitle { text-align: center; margin: 8px 4px 0; font-size: 10.5px; line-height: 1.6; letter-spacing: 0.03em; color: #55626f; }
@@ -241,6 +241,7 @@ a { color: inherit; text-decoration: none; }
 .ref b { display: block; font-size: 10.5px; margin-bottom: 3px; word-break: normal; color: #25313c; }
 .ex-name { font-size: 11px; font-weight: 700; color: #25313c; }
 .ex-name span { font-weight: 300; color: #6b7785; }
+.ex-name .tag { float: right; font-style: normal; font-weight: 400; font-size: 8.5px; line-height: 13px; letter-spacing: 0.12em; color: #8a95a1; }
 .ex-sub { font-size: 10.5px; color: #6b7785; }
 .ex-role { font-size: 10.5px; font-weight: 700; text-decoration: underline; margin: 3px 0 4px; color: #25313c; }
 .ex-p { font-size: 10px; line-height: 1.55; margin-bottom: 4px; text-align: justify; hyphens: auto; -webkit-hyphens: auto; color: #3b4650; }
@@ -352,12 +353,17 @@ function sidebarBlocks(cv: CVDoc): Block[] {
   blocks.push({ html: `<div class="blk" style="padding-bottom:0">${iconHeader(L.skillsShort, "skills")}</div>`, keepWithNext: true });
   for (const g of cv.skillGroups) {
     blocks.push({
-      html: `<div class="blk" style="padding-bottom:6px"><div class="sg">${esc(g.label)}</div><div class="skills">${g.items
-        .map(
-          (s) =>
-            `<div class="sk${s.name.length <= 22 ? " half" : ""}"><div class="sk-name">${esc(s.name)}</div>${bar(s.level)}</div>`
-        )
-        .join("")}</div></div>`,
+      html: `<div class="blk" style="padding-bottom:6px"><div class="sg">${esc(g.label)}</div><div class="skills">${(() => {
+          // Meia coluna so quando o item tem par; item sozinho usa a largura toda, para a barra nao parecer menor.
+          const short = g.items.map((s) => s.name.length <= 22);
+          const half: boolean[] = [];
+          for (let i = 0; i < short.length; i++) {
+            if (short[i] && short[i + 1]) { half[i] = true; half[i + 1] = true; i++; } else half[i] = false;
+          }
+          return g.items
+            .map((s, i) => `<div class="sk${half[i] ? " half" : ""}"><div class="sk-name">${esc(s.name)}</div>${bar(s.level)}</div>`)
+            .join("");
+        })()}</div></div>`,
     });
   }
   blocks.push({
@@ -374,7 +380,7 @@ function mainBlocks(cv: CVDoc): Block[] {
   for (const e of cv.experiences) {
     blocks.push({
       html: `<div class="blk" style="padding-bottom:16px"><i class="dot"></i>
-        <div class="ex-name">${esc(e.name)} <span>(${esc(e.period)})</span></div>
+        <div class="ex-name">${e.tag ? `<em class="tag">${esc(e.tag)}</em>` : ""}${esc(e.name)} <span>(${esc(e.period)})</span></div>
         ${e.subtitle ? `<div class="ex-sub">${esc(e.subtitle)}</div>` : ""}
         <div class="ex-role">${esc(e.role)}</div>
         ${e.bullets.map((b) => `<p class="ex-p" lang="${cv.locale}">${esc(b)}</p>`).join("")}</div>`,

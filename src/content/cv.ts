@@ -56,8 +56,6 @@ export const cvSkillGroups: CVSkillGroupDef[] = [
       { name: t("SAP S/4HANA e ECC", "SAP S/4HANA and ECC"), level: 4 },
       { name: t("SAP Build Work Zone e Fiori Launchpad", "SAP Build Work Zone and Fiori Launchpad"), level: 4 },
       { name: t("SAP HANA Nativo (Calculation Views e Table Functions)", "Native SAP HANA (Calculation Views and Table Functions)"), level: 3 },
-      { name: t("SAP EWM"), level: 2 },
-      { name: t("SAP EHS Environment Management"), level: 2 },
     ],
   },
   {

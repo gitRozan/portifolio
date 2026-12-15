@@ -153,6 +153,7 @@ export function PortfolioPage() {
           company: exp.company,
           role: t(`content.experience.${exp.id}.role`),
           period: `${expStart} - ${expEnd}${dur ? ` (${dur})` : ""}`,
+          tag: exp.pj ? "PJ" : undefined,
           highlights: toStringArray(t.raw(`content.experience.${exp.id}.highlights`)),
           subtopics,
         };

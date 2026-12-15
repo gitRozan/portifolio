@@ -124,7 +124,6 @@ export const experiences: Experience[] = [
   },
   {
     id: "agrobold",
-    pj: true,
     company: "AgroBold Tecnologia",
     logoUrl: "/assets/logos/agrobold.svg",
     startYM: "2019-05",
@@ -252,7 +251,7 @@ export const skillGroups: SkillGroup[] = [
   },
   {
     id: "abapClassic",
-    items: ["BAdI", "User Exit", "Enhancement Point", "BAPI", "RFC", "IDoc", "Web Services", "ALV", "Report", "Module Pool", "SmartForms", "Adobe Forms", "BDC", "SPAU/SPDD", "ST05 / SAT", "ATC"],
+    items: ["BAdI", "User Exit", "Enhancement Point", "BAPI", "RFC", "IDoc", "Web Services", "ALV", "Report", "Module Pool", "SmartForms", "Adobe Forms", "BDC", "ST05 / SAT", "ATC"],
   },
   {
     id: "integration",
